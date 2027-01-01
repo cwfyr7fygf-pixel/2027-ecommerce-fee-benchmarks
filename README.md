@@ -3,7 +3,8 @@
 Open-source, structured 2027 planning benchmarks for cross-border e-commerce marketplace commissions, fulfillment fees, regional VAT/SST/JCT rules, and cross-border payout FX spreads. Maintained by [SellerToolAI](https://sellertoolai.com) and released under **CC BY 4.0**.
 
 - **Web Benchmark Hub**: https://sellertoolai.com/benchmarks/
-- **Public Read-Only MCP Server**: `https://sellertoolai.com/mcp`
+- **Public Read-Only MCP Server (v1.2.0, 5 Tools)**: `https://sellertoolai.com/mcp` (includes `calc_us_tariff_landed_cost`)
+- **2027 US Tariff & EU/UK VAT Calculators**: https://sellertoolai.com/us-tariff-landed-cost-calculator/ · https://sellertoolai.com/eu-uk-vat-ioss-calculator/
 - **MCP Server Card (SEP-2127)**: https://sellertoolai.com/.well-known/mcp/server-card.json
 - **A2A Agent Card (v0.3)**: https://sellertoolai.com/.well-known/agent-card.json
 - **AI Catalog Manifest**: https://sellertoolai.com/.well-known/ai-catalog.json
