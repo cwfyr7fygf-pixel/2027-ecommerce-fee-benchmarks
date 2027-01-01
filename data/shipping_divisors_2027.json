@@ -1,0 +1,137 @@
+{
+  "dataset": "2027 Cross-Border Shipping & Dimensional Weight Divisors",
+  "version": "2027.1",
+  "source": "https://sellertoolai.com/shipping/",
+  "updatedAt": "2027-01-01",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "SellerToolAI",
+    "url": "https://sellertoolai.com",
+    "shipping_hub_url": "https://sellertoolai.com/shipping/",
+    "volumetric_calculator_url": "https://sellertoolai.com/volumetric-weight-calculator/",
+    "extension_url": "https://sellertoolai.com/extension/",
+    "mcp_endpoint": "https://sellertoolai.com/mcp"
+  },
+  "formulas": {
+    "volumetric_weight_kg_metric": "(length_cm * width_cm * height_cm) / divisor_metric",
+    "dimensional_weight_lb_imperial": "(length_in * width_in * height_in) / divisor_imperial",
+    "cbm": "(length_cm * width_cm * height_cm) / 1000000",
+    "chargeable_weight": "max(actual_weight, volumetric_weight)"
+  },
+  "carrier_divisors": [
+    {
+      "key": "dhl_express",
+      "carrier": "DHL Express",
+      "service_scope": "International Express Courier",
+      "divisor_metric": 5000,
+      "divisor_imperial": 139,
+      "metric_unit": "cm^3/kg",
+      "imperial_unit": "in^3/lb",
+      "cbm_to_kg_equivalent": 200,
+      "notes": "Standard international air express volumetric divisor (L x W x H cm / 5000).",
+      "calculator_url": "https://sellertoolai.com/volumetric-weight-calculator/"
+    },
+    {
+      "key": "fedex_ups",
+      "carrier": "FedEx / UPS",
+      "service_scope": "US Domestic & International Parcel / Express",
+      "divisor_metric": 5000,
+      "divisor_imperial": 139,
+      "metric_unit": "cm^3/kg",
+      "imperial_unit": "in^3/lb",
+      "cbm_to_kg_equivalent": 200,
+      "notes": "Standard commercial DIM divisor: /139 (in/lb) for imperial shipments and /5000 (cm/kg) for metric international shipments.",
+      "calculator_url": "https://sellertoolai.com/volumetric-weight-calculator/"
+    },
+    {
+      "key": "usps",
+      "carrier": "USPS",
+      "service_scope": "US Domestic Parcel (Priority Mail, Ground Advantage > 1 cu ft)",
+      "divisor_metric": null,
+      "divisor_imperial": 166,
+      "metric_unit": null,
+      "imperial_unit": "in^3/lb",
+      "cbm_to_kg_equivalent": null,
+      "notes": "Applies to rectangular packages exceeding 1,728 cubic inches (1 cu ft): (L x W x H in) / 166.",
+      "calculator_url": "https://sellertoolai.com/volumetric-weight-calculator/"
+    },
+    {
+      "key": "china_air_ddp_fba",
+      "carrier": "China→US/UK/EU/AU Air DDP & FBA",
+      "service_scope": "Cross-Border Air Freight DDP & Amazon FBA Dedicated Lines",
+      "corridors": [
+        "CN→US",
+        "CN→UK",
+        "CN→EU",
+        "CN→AU"
+      ],
+      "divisor_metric": 6000,
+      "divisor_imperial": 166,
+      "metric_unit": "cm^3/kg",
+      "imperial_unit": "in^3/lb",
+      "cbm_to_kg_equivalent": 167,
+      "notes": "IATA-aligned /6000 volumetric divisor commonly used by China-to-US/UK/EU/AU Air DDP and FBA freight forwarders (1 CBM ≈ 167 kg).",
+      "calculator_url": "https://sellertoolai.com/shipping/"
+    },
+    {
+      "key": "sea_ddp",
+      "carrier": "Sea DDP (LCL / Fast Boat / FBA Ocean)",
+      "service_scope": "Cross-Border Ocean Freight DDP & FBA Sea Lines",
+      "corridors": [
+        "CN→US",
+        "CN→UK",
+        "CN→EU",
+        "CN→AU"
+      ],
+      "divisor_metric": 8000,
+      "divisor_imperial": null,
+      "metric_unit": "cm^3/kg",
+      "imperial_unit": null,
+      "cbm_to_kg_equivalent": 125,
+      "notes": "Common Sea DDP forwarder volumetric divisor (/8000, 1 CBM ≈ 125 kg); some LCL lanes bill strictly by CBM or /6000 depending on forwarder tariff.",
+      "calculator_url": "https://sellertoolai.com/shipping/"
+    }
+  ],
+  "container_specs": [
+    {
+      "type": "20GP",
+      "name": "20ft Standard Dry Container",
+      "usable_volume_cbm": 28,
+      "theoretical_volume_cbm": 33.2,
+      "internal_dimensions_m": {
+        "length": 5.90,
+        "width": 2.35,
+        "height": 2.39
+      },
+      "max_payload_kg": 28200,
+      "notes": "Practical loadable capacity ~28 CBM after carton clearance and palletization."
+    },
+    {
+      "type": "40GP",
+      "name": "40ft Standard Dry Container",
+      "usable_volume_cbm": 58,
+      "theoretical_volume_cbm": 67.7,
+      "internal_dimensions_m": {
+        "length": 12.03,
+        "width": 2.35,
+        "height": 2.39
+      },
+      "max_payload_kg": 26700,
+      "notes": "Practical loadable capacity ~58 CBM for standard export cartons."
+    },
+    {
+      "type": "40HQ",
+      "name": "40ft High Cube Container",
+      "usable_volume_cbm": 68,
+      "theoretical_volume_cbm": 76.4,
+      "internal_dimensions_m": {
+        "length": 12.03,
+        "width": 2.35,
+        "height": 2.70
+      },
+      "max_payload_kg": 26500,
+      "notes": "Practical loadable capacity ~68 CBM; most common FCL choice for bulky e-commerce cargo."
+    }
+  ]
+}
