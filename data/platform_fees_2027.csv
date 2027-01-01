@@ -1,0 +1,18 @@
+platform,market_or_plan,currency,referral_or_blended_fee_pct,fixed_fee_local,tax_or_surcharge_note,source_reference,last_updated,calculator_url
+Amazon FBA,US (Standard 1 lb),USD,15.0,4.75,Marketplace Facilitator sales tax; FBA ~$4.75/unit (12-16 oz),Amazon Seller Central,2027-01-01,https://sellertoolai.com/amazon-fba-calculator/
+Amazon FBA,UK,GBP,15.0,0.00,20% VAT tax-inclusive (Price * 20 / 120) + FBA fulfillment fee,Amazon Seller Central,2027-01-01,https://sellertoolai.com/amazon-fba-calculator/
+Amazon FBA,DE,EUR,15.0,0.00,19% VAT tax-inclusive (Price * 19 / 119) + FBA fulfillment fee,Amazon Seller Central,2027-01-01,https://sellertoolai.com/amazon-fba-calculator/
+Amazon FBA,JP,JPY,15.0,0.00,10% JCT tax-inclusive (Price * 10 / 110) + FBA fulfillment fee,Amazon Seller Central,2027-01-01,https://sellertoolai.com/amazon-fba-calculator/
+TikTok Shop,US,USD,6.0,0.00,Category-dependent; typical creator affiliate 10%-20%,TikTok Shop Policy,2027-01-01,https://sellertoolai.com/tiktok-shop-profit-calculator/
+TikTok Shop,UK,GBP,5.0,0.00,Mainstream categories; typical creator affiliate 10%-20%,TikTok Shop Seller University,2027-01-01,https://sellertoolai.com/tiktok-shop-profit-calculator/
+TikTok Shop,SEA,Local,4.0,0.00,Southeast Asia mainstream categories,TikTok Shop Seller University,2027-01-01,https://sellertoolai.com/tiktok-shop-profit-calculator/
+Temu,Semi-Managed (US/EU),USD,8.0,0.00,Blended estimate; seller pays overseas warehouse and last-mile shipping,Temu Seller Center,2027-01-01,https://sellertoolai.com/temu-profit-calculator/
+Temu,Fully-Managed,CNY,0.0,0.00,Supply-quote model in RMB; seller covers COGS and domestic hub shipping,Temu Seller Center,2027-01-01,https://sellertoolai.com/temu-profit-calculator/
+Shopee,PH,PHP,10.5,0.00,Commission + transaction + FSS/CCB service programs,Shopee Seller Hub,2027-01-01,https://sellertoolai.com/shopee-profit-calculator/
+Shopee,MY,MYR,11.0,0.00,8% SST applied on platform fees,Shopee Seller Hub,2027-01-01,https://sellertoolai.com/shopee-profit-calculator/
+Shopee,SG,SGD,11.0,0.00,9% GST considerations for GST-registered sellers,Shopee Seller Hub,2027-01-01,https://sellertoolai.com/shopee-profit-calculator/
+Shopee,TH,THB,10.5,0.00,VAT applied on platform service fees,Shopee Seller Hub,2027-01-01,https://sellertoolai.com/shopee-profit-calculator/
+Shopee,BR,BRL,14.0,4.50,R$4.50 fixed fee per item sold,Shopee Seller Hub,2027-01-01,https://sellertoolai.com/shopee-profit-calculator/
+Shopify DTC,Basic,USD,2.9,0.30,+2.0% surcharge for third-party payment gateways,Shopify Pricing,2027-01-01,https://sellertoolai.com/shopify-roas-calculator/
+Shopify DTC,Grow,USD,2.7,0.30,+1.0% surcharge for third-party payment gateways,Shopify Pricing,2027-01-01,https://sellertoolai.com/shopify-roas-calculator/
+Shopify DTC,Advanced,USD,2.5,0.30,+0.6% surcharge for third-party payment gateways,Shopify Pricing,2027-01-01,https://sellertoolai.com/shopify-roas-calculator/

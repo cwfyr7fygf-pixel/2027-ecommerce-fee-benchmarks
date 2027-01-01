@@ -1,0 +1,198 @@
+{
+  "dataset": "2027 Cross-Border E-Commerce Marketplace Fee Benchmarks",
+  "version": "2027.1",
+  "last_updated": "2027-01-01",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "SellerToolAI",
+    "url": "https://sellertoolai.com",
+    "benchmarks_url": "https://sellertoolai.com/benchmarks/",
+    "mcp_endpoint": "https://sellertoolai.com/mcp"
+  },
+  "disclaimer": "All figures represent 2027 unit-economics planning benchmarks. Verify category-specific tiers, surcharges, and statutory taxes against official Seller Central or marketplace settlement statements.",
+  "platforms": {
+    "amazon_fba": {
+      "name": "Amazon FBA",
+      "calculator_url": "https://sellertoolai.com/amazon-fba-calculator/",
+      "source_reference": "Amazon Seller Central Fee Schedule",
+      "referral_fee_pct": {
+        "standard_most_categories": 15.0,
+        "consumer_electronics": 8.0,
+        "beauty_under_10_usd": 8.0,
+        "apparel_standard": 17.0
+      },
+      "us_fba_fulfillment_tiers_usd": [
+        {
+          "tier": "Small Standard (4-8 oz)",
+          "estimated_fee_usd": 3.40
+        },
+        {
+          "tier": "Large Standard (12-16 oz / ~1 lb)",
+          "estimated_fee_usd": 4.75
+        },
+        {
+          "tier": "Large Standard (1-2 lb)",
+          "estimated_fee_usd": 5.77
+        },
+        {
+          "tier": "Large Bulky (up to 50 lb)",
+          "estimated_fee_usd": 9.73
+        }
+      ],
+      "us_monthly_storage_per_cu_ft_usd": {
+        "jan_sep_standard": 0.78,
+        "oct_dec_q4_peak": 2.40
+      },
+      "markets": {
+        "US": {
+          "currency": "USD",
+          "typical_referral_pct": 15.0,
+          "tax_rate_pct": 0.0,
+          "tax_handling": "Sales tax collected and remitted by Amazon (Marketplace Facilitator)"
+        },
+        "UK": {
+          "currency": "GBP",
+          "typical_referral_pct": 15.0,
+          "tax_rate_pct": 20.0,
+          "tax_type": "VAT",
+          "tax_handling": "20% VAT (tax-inclusive: Price * 20 / 120)"
+        },
+        "DE": {
+          "currency": "EUR",
+          "typical_referral_pct": 15.0,
+          "tax_rate_pct": 19.0,
+          "tax_type": "VAT",
+          "tax_handling": "19% VAT (tax-inclusive: Price * 19 / 119)"
+        },
+        "JP": {
+          "currency": "JPY",
+          "typical_referral_pct": 15.0,
+          "tax_rate_pct": 10.0,
+          "tax_type": "JCT",
+          "tax_handling": "10% JCT (tax-inclusive: Price * 10 / 110)"
+        }
+      }
+    },
+    "tiktok_shop": {
+      "name": "TikTok Shop",
+      "calculator_url": "https://sellertoolai.com/tiktok-shop-profit-calculator/",
+      "source_reference": "TikTok Shop Seller University & Policy Center",
+      "markets": {
+        "US": {
+          "currency": "USD",
+          "referral_fee_pct": 6.0,
+          "scope": "Category-dependent standard benchmark"
+        },
+        "UK": {
+          "currency": "GBP",
+          "referral_fee_pct": 5.0,
+          "scope": "Mainstream category benchmark"
+        },
+        "SEA": {
+          "currency": "Local",
+          "referral_fee_pct": 4.0,
+          "scope": "Southeast Asia mainstream category benchmark"
+        }
+      },
+      "creator_affiliate_commission_pct": {
+        "min": 10.0,
+        "typical": 15.0,
+        "max": 20.0
+      },
+      "gmv_max_roas_note": "Break-Even ROAS = Selling Price / Profit Before Ads; set GMV Max target ROI above Break-Even ROAS plus target margin buffer."
+    },
+    "temu": {
+      "name": "Temu",
+      "calculator_url": "https://sellertoolai.com/temu-profit-calculator/",
+      "source_reference": "Temu Seller Center Reference",
+      "models": {
+        "semi_managed": {
+          "markets": ["US", "EU"],
+          "settlement_currency": "USD",
+          "blended_platform_fee_pct_est": 8.0,
+          "typical_promo_and_return_buffer_pct": 5.0,
+          "fulfillment_model": "Local overseas warehouse and last-mile shipping paid by seller"
+        },
+        "fully_managed": {
+          "markets": ["US", "EU", "Global"],
+          "settlement_currency": "CNY",
+          "blended_platform_fee_pct_est": null,
+          "default_usd_cny_rate": 7.25,
+          "fulfillment_model": "Supply-quote model in RMB; seller covers product COGS, domestic hub shipping, packaging/labeling, and quality/return reserve"
+        }
+      }
+    },
+    "shopee": {
+      "name": "Shopee",
+      "calculator_url": "https://sellertoolai.com/shopee-profit-calculator/",
+      "source_reference": "Shopee Seller Education Hub",
+      "blended_fee_range_pct": "9.0-13.0",
+      "markets": {
+        "PH": {
+          "currency": "PHP",
+          "blended_fee_pct_est": 10.5,
+          "fixed_fee_local": 0.0,
+          "fee_tax_pct": 0.0,
+          "notes": "Commission + transaction fee + FSS/CCB service programs"
+        },
+        "MY": {
+          "currency": "MYR",
+          "blended_fee_pct_est": 11.0,
+          "fixed_fee_local": 0.0,
+          "fee_tax_pct": 8.0,
+          "fee_tax_type": "SST",
+          "notes": "8% SST applied on platform fees"
+        },
+        "SG": {
+          "currency": "SGD",
+          "blended_fee_pct_est": 11.0,
+          "fixed_fee_local": 0.0,
+          "fee_tax_pct": 9.0,
+          "fee_tax_type": "GST",
+          "notes": "9% GST considerations for GST-registered sellers"
+        },
+        "TH": {
+          "currency": "THB",
+          "blended_fee_pct_est": 10.5,
+          "fixed_fee_local": 0.0,
+          "fee_tax_pct": 7.0,
+          "fee_tax_type": "VAT",
+          "notes": "VAT applied on platform service fees"
+        },
+        "BR": {
+          "currency": "BRL",
+          "blended_fee_pct_est": 14.0,
+          "fixed_fee_local": 4.50,
+          "fee_tax_pct": 0.0,
+          "notes": "R$4.50 fixed fee per item sold"
+        }
+      }
+    },
+    "shopify": {
+      "name": "Shopify DTC",
+      "calculator_url": "https://sellertoolai.com/shopify-roas-calculator/",
+      "source_reference": "Shopify Pricing Schedule",
+      "plans": {
+        "basic": {
+          "plan_name": "Basic",
+          "shopify_payments_card_fee_pct": 2.9,
+          "shopify_payments_fixed_fee_usd": 0.30,
+          "third_party_gateway_surcharge_pct": 2.0
+        },
+        "grow": {
+          "plan_name": "Grow",
+          "shopify_payments_card_fee_pct": 2.7,
+          "shopify_payments_fixed_fee_usd": 0.30,
+          "third_party_gateway_surcharge_pct": 1.0
+        },
+        "advanced": {
+          "plan_name": "Advanced",
+          "shopify_payments_card_fee_pct": 2.5,
+          "shopify_payments_fixed_fee_usd": 0.30,
+          "third_party_gateway_surcharge_pct": 0.6
+        }
+      }
+    }
+  }
+}
