@@ -1,0 +1,53 @@
+{
+  "dataset": "2027 US Import Tariffs, CBP MPF/HMF & Section 321 Landed Cost Benchmarks",
+  "version": "2027.1",
+  "last_updated": "2027-01-01",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "SellerToolAI",
+    "url": "https://sellertoolai.com",
+    "calculator_url": "https://sellertoolai.com/us-tariff-landed-cost-calculator/",
+    "guide_url": "https://sellertoolai.com/guides/us-de-minimis-section-321-tariff-landed-cost-2027/",
+    "mcp_endpoint": "https://sellertoolai.com/mcp",
+    "mcp_tool_name": "calc_us_tariff_landed_cost"
+  },
+  "customs_rules_2027": {
+    "dutiable_valuation_basis": "Commercial-invoice factory FOB transaction value on B2B Formal Entry (international ocean/air freight excluded when itemized separately).",
+    "formal_entry_threshold_fob_usd": 2500.0,
+    "mpf_formal_rate_pct": 0.3464,
+    "mpf_formal_min_usd": 32.71,
+    "mpf_formal_max_usd": 634.62,
+    "mpf_informal_automated_usd": 2.62,
+    "hmf_ocean_rate_pct": 0.125,
+    "hmf_air_rate_pct": 0.0,
+    "section_321_de_minimis_threshold_usd": 800.0,
+    "section_321_note": "When Section 321 duty-free entry is unavailable for specific origin countries or tariff lines, consolidating inventory into bulk Ocean Formal Entry + US 3PL/FBA typically lowers landed unit cost by $2.00-$4.00/unit vs. direct air packets."
+  },
+  "category_presets": {
+    "home_kitchen": { "base_mfn_pct": 5.3, "additional_tariff_pct": 25.0, "combined_duty_pct": 30.3 },
+    "apparel": { "base_mfn_pct": 16.5, "additional_tariff_pct": 25.0, "combined_duty_pct": 41.5 },
+    "electronics": { "base_mfn_pct": 0.0, "additional_tariff_pct": 25.0, "combined_duty_pct": 25.0 },
+    "beauty": { "base_mfn_pct": 0.0, "additional_tariff_pct": 25.0, "combined_duty_pct": 25.0 },
+    "toys": { "base_mfn_pct": 0.0, "additional_tariff_pct": 20.0, "combined_duty_pct": 20.0 },
+    "pet": { "base_mfn_pct": 4.0, "additional_tariff_pct": 25.0, "combined_duty_pct": 29.0 },
+    "supplements": { "base_mfn_pct": 6.4, "additional_tariff_pct": 20.0, "combined_duty_pct": 26.4 }
+  },
+  "worked_example_2000_units_home_kitchen_ocean": {
+    "fob_unit_usd": 6.00,
+    "quantity": 2000,
+    "fob_total_usd": 12000.00,
+    "base_mfn_pct": 5.3,
+    "additional_tariff_pct": 25.0,
+    "base_mfn_duty_usd": 636.00,
+    "additional_tariff_usd": 3000.00,
+    "mpf_formal_usd": 41.57,
+    "hmf_ocean_usd": 15.00,
+    "brokerage_usd": 150.00,
+    "intl_ocean_freight_usd": 900.00,
+    "domestic_drayage_usd": 250.00,
+    "total_landed_shipment_usd": 16992.57,
+    "landed_unit_cost_usd": 8.50,
+    "landed_to_fob_multiplier": 1.42
+  }
+}
