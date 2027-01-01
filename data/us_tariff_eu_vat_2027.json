@@ -1,0 +1,99 @@
+{
+  "dataset": "2027 US Import Tariffs (MPF/HMF & HTS Presets) and EU/UK VAT & IOSS Benchmarks",
+  "version": "2027.1",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://sellertoolai.com/benchmarks/",
+  "updated": "2027-01-01",
+  "publisher": {
+    "name": "SellerToolAI",
+    "url": "https://sellertoolai.com",
+    "mcp_endpoint": "https://sellertoolai.com/mcp"
+  },
+  "us_import_customs_2027": {
+    "mpf_formal_rate": 0.003464,
+    "mpf_formal_min_usd": 32.71,
+    "mpf_formal_max_usd": 634.62,
+    "mpf_informal_usd": 2.62,
+    "formal_entry_threshold_usd": 2500,
+    "hmf_ocean_rate": 0.00125,
+    "hmf_air_rate": 0,
+    "category_hts_planning_presets": [
+      {
+        "category": "Home & Kitchen",
+        "key": "home_kitchen",
+        "base_mfn_rate_pct": 5.3,
+        "additional_tariff_rate_pct": 25.0,
+        "combined_duty_rate_pct": 30.3
+      },
+      {
+        "category": "Apparel",
+        "key": "apparel",
+        "base_mfn_rate_pct": 16.5,
+        "additional_tariff_rate_pct": 25.0,
+        "combined_duty_rate_pct": 41.5
+      },
+      {
+        "category": "Consumer Electronics",
+        "key": "consumer_electronics",
+        "base_mfn_rate_pct": 0.0,
+        "additional_tariff_rate_pct": 25.0,
+        "combined_duty_rate_pct": 25.0
+      },
+      {
+        "category": "Beauty & Skincare",
+        "key": "beauty_skincare",
+        "base_mfn_rate_pct": 0.0,
+        "additional_tariff_rate_pct": 25.0,
+        "combined_duty_rate_pct": 25.0
+      },
+      {
+        "category": "Toys & Games",
+        "key": "toys_games",
+        "base_mfn_rate_pct": 0.0,
+        "additional_tariff_rate_pct": 20.0,
+        "combined_duty_rate_pct": 20.0
+      },
+      {
+        "category": "Pet Supplies",
+        "key": "pet_supplies",
+        "base_mfn_rate_pct": 4.0,
+        "additional_tariff_rate_pct": 25.0,
+        "combined_duty_rate_pct": 29.0
+      },
+      {
+        "category": "Supplements",
+        "key": "supplements",
+        "base_mfn_rate_pct": 6.4,
+        "additional_tariff_rate_pct": 20.0,
+        "combined_duty_rate_pct": 26.4
+      }
+    ],
+    "calculator_url": "https://sellertoolai.com/us-tariff-landed-cost-calculator/",
+    "mcp_tool": "calc_us_tariff_landed_cost"
+  },
+  "eu_uk_vat_ioss_2027": {
+    "uk_low_value_threshold_gbp": 135,
+    "eu_ioss_threshold_eur": 150,
+    "standard_vat_rates": {
+      "UK": 0.20,
+      "DE": 0.19,
+      "FR": 0.20,
+      "IT": 0.22,
+      "ES": 0.21,
+      "NL": 0.21,
+      "PL": 0.23
+    },
+    "standard_vat_rates_pct": {
+      "UK": 20,
+      "DE": 19,
+      "FR": 20,
+      "IT": 22,
+      "ES": 21,
+      "NL": 21,
+      "PL": 23
+    },
+    "calculator_url": "https://sellertoolai.com/eu-uk-vat-ioss-calculator/",
+    "mcp_tool": "calc_eu_uk_vat_ioss_margin"
+  }
+}
