@@ -21,33 +21,33 @@
       "key": "wise",
       "name": "Wise Business",
       "explicit_fee_pct": 0.45,
-      "hidden_spread_pct": 0.0,
-      "fixed_fee_per_payout_source": 0.0,
+      "hidden_spread_pct": 0,
+      "fixed_fee_per_payout_source": 0,
       "source_reference": "Wise Business Public Pricing"
     },
     {
       "key": "payoneer",
       "name": "Payoneer / Airwallex",
-      "explicit_fee_pct": 0.80,
+      "explicit_fee_pct": 0.8,
       "explicit_fee_range_pct": "0.5-1.2",
-      "hidden_spread_pct": 0.30,
-      "fixed_fee_per_payout_source": 0.0,
+      "hidden_spread_pct": 0.3,
+      "fixed_fee_per_payout_source": 0,
       "source_reference": "Published commercial multi-currency account schedules"
     },
     {
       "key": "bank",
       "name": "Bank SWIFT Wire",
       "explicit_fee_pct": 0.15,
-      "hidden_spread_pct": 2.50,
-      "fixed_fee_per_payout_source": 35.0,
+      "hidden_spread_pct": 2.5,
+      "fixed_fee_per_payout_source": 35,
       "source_reference": "Standard commercial wire & retail FX board schedules"
     },
     {
       "key": "paypal",
       "name": "PayPal Cross-Border",
-      "explicit_fee_pct": 0.0,
-      "hidden_spread_pct": 3.50,
-      "fixed_fee_per_payout_source": 35.0,
+      "explicit_fee_pct": 0,
+      "hidden_spread_pct": 3.5,
+      "fixed_fee_per_payout_source": 35,
       "source_reference": "Standard cross-border withdrawal & currency conversion schedules"
     }
   ],
@@ -58,7 +58,6 @@
       "source_currency": "USD",
       "target_currency": "AUD",
       "reference_mid_rate": 1.54,
-      "default_monthly_volume": 10000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/usd-to-aud-payout-fees/"
     },
@@ -68,7 +67,6 @@
       "source_currency": "USD",
       "target_currency": "CNY",
       "reference_mid_rate": 7.25,
-      "default_monthly_volume": 15000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/usd-to-cny-payout-fees/"
     },
@@ -78,7 +76,6 @@
       "source_currency": "USD",
       "target_currency": "GBP",
       "reference_mid_rate": 0.79,
-      "default_monthly_volume": 10000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/usd-to-gbp-payout-fees/"
     },
@@ -88,7 +85,6 @@
       "source_currency": "USD",
       "target_currency": "EUR",
       "reference_mid_rate": 0.92,
-      "default_monthly_volume": 10000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/usd-to-eur-payout-fees/"
     },
@@ -98,7 +94,6 @@
       "source_currency": "USD",
       "target_currency": "CAD",
       "reference_mid_rate": 1.39,
-      "default_monthly_volume": 10000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/usd-to-cad-payout-fees/"
     },
@@ -107,8 +102,7 @@
       "group": "usd_outbound",
       "source_currency": "USD",
       "target_currency": "PHP",
-      "reference_mid_rate": 58.20,
-      "default_monthly_volume": 8000,
+      "reference_mid_rate": 58.2,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/usd-to-php-payout-fees/"
     },
@@ -118,7 +112,6 @@
       "source_currency": "USD",
       "target_currency": "MYR",
       "reference_mid_rate": 4.45,
-      "default_monthly_volume": 8000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/usd-to-myr-payout-fees/"
     },
@@ -128,7 +121,6 @@
       "source_currency": "USD",
       "target_currency": "SGD",
       "reference_mid_rate": 1.34,
-      "default_monthly_volume": 12000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/usd-to-sgd-payout-fees/"
     },
@@ -137,8 +129,7 @@
       "group": "usd_outbound",
       "source_currency": "USD",
       "target_currency": "THB",
-      "reference_mid_rate": 34.50,
-      "default_monthly_volume": 8000,
+      "reference_mid_rate": 34.5,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/usd-to-thb-payout-fees/"
     },
@@ -148,7 +139,6 @@
       "source_currency": "USD",
       "target_currency": "BRL",
       "reference_mid_rate": 5.85,
-      "default_monthly_volume": 10000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/usd-to-brl-payout-fees/"
     },
@@ -157,8 +147,7 @@
       "group": "usd_outbound",
       "source_currency": "USD",
       "target_currency": "JPY",
-      "reference_mid_rate": 154.0,
-      "default_monthly_volume": 10000,
+      "reference_mid_rate": 154,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/usd-to-jpy-payout-fees/"
     },
@@ -168,7 +157,6 @@
       "source_currency": "EUR",
       "target_currency": "CNY",
       "reference_mid_rate": 7.85,
-      "default_monthly_volume": 12000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/eur-to-cny-payout-fees/"
     },
@@ -178,7 +166,6 @@
       "source_currency": "GBP",
       "target_currency": "CNY",
       "reference_mid_rate": 9.15,
-      "default_monthly_volume": 10000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/gbp-to-cny-payout-fees/"
     },
@@ -188,7 +175,6 @@
       "source_currency": "EUR",
       "target_currency": "USD",
       "reference_mid_rate": 1.09,
-      "default_monthly_volume": 10000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/eur-to-usd-payout-fees/"
     },
@@ -198,7 +184,6 @@
       "source_currency": "GBP",
       "target_currency": "USD",
       "reference_mid_rate": 1.27,
-      "default_monthly_volume": 10000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/gbp-to-usd-payout-fees/"
     },
@@ -208,7 +193,6 @@
       "source_currency": "AUD",
       "target_currency": "USD",
       "reference_mid_rate": 0.65,
-      "default_monthly_volume": 12000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/aud-to-usd-payout-fees/"
     },
@@ -217,8 +201,7 @@
       "group": "aud_cad_sgd_cross",
       "source_currency": "AUD",
       "target_currency": "CNY",
-      "reference_mid_rate": 4.70,
-      "default_monthly_volume": 15000,
+      "reference_mid_rate": 4.7,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/aud-to-cny-payout-fees/"
     },
@@ -228,7 +211,6 @@
       "source_currency": "CAD",
       "target_currency": "USD",
       "reference_mid_rate": 0.72,
-      "default_monthly_volume": 10000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/cad-to-usd-payout-fees/"
     },
@@ -238,7 +220,6 @@
       "source_currency": "SGD",
       "target_currency": "USD",
       "reference_mid_rate": 0.75,
-      "default_monthly_volume": 12000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/sgd-to-usd-payout-fees/"
     },
@@ -248,9 +229,116 @@
       "source_currency": "EUR",
       "target_currency": "GBP",
       "reference_mid_rate": 0.86,
-      "default_monthly_volume": 10000,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/eur-to-gbp-payout-fees/"
+    },
+    {
+      "slug": "usd-to-inr-payout-fees",
+      "group": "usd_outbound",
+      "source_currency": "USD",
+      "target_currency": "INR",
+      "reference_mid_rate": 85.5,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/usd-to-inr-payout-fees/"
+    },
+    {
+      "slug": "usd-to-vnd-payout-fees",
+      "group": "usd_outbound",
+      "source_currency": "USD",
+      "target_currency": "VND",
+      "reference_mid_rate": 25400,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/usd-to-vnd-payout-fees/"
+    },
+    {
+      "slug": "usd-to-idr-payout-fees",
+      "group": "usd_outbound",
+      "source_currency": "USD",
+      "target_currency": "IDR",
+      "reference_mid_rate": 16200,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/usd-to-idr-payout-fees/"
+    },
+    {
+      "slug": "usd-to-mxn-payout-fees",
+      "group": "usd_outbound",
+      "source_currency": "USD",
+      "target_currency": "MXN",
+      "reference_mid_rate": 20.2,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/usd-to-mxn-payout-fees/"
+    },
+    {
+      "slug": "usd-to-hkd-payout-fees",
+      "group": "usd_outbound",
+      "source_currency": "USD",
+      "target_currency": "HKD",
+      "reference_mid_rate": 7.78,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/usd-to-hkd-payout-fees/"
+    },
+    {
+      "slug": "usd-to-krw-payout-fees",
+      "group": "usd_outbound",
+      "source_currency": "USD",
+      "target_currency": "KRW",
+      "reference_mid_rate": 1420,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/usd-to-krw-payout-fees/"
+    },
+    {
+      "slug": "usd-to-twd-payout-fees",
+      "group": "usd_outbound",
+      "source_currency": "USD",
+      "target_currency": "TWD",
+      "reference_mid_rate": 32.5,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/usd-to-twd-payout-fees/"
+    },
+    {
+      "slug": "gbp-to-eur-payout-fees",
+      "group": "aud_cad_sgd_cross",
+      "source_currency": "GBP",
+      "target_currency": "EUR",
+      "reference_mid_rate": 1.16,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/gbp-to-eur-payout-fees/"
+    },
+    {
+      "slug": "eur-to-aud-payout-fees",
+      "group": "aud_cad_sgd_cross",
+      "source_currency": "EUR",
+      "target_currency": "AUD",
+      "reference_mid_rate": 1.67,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/eur-to-aud-payout-fees/"
+    },
+    {
+      "slug": "jpy-to-usd-payout-fees",
+      "group": "aud_cad_sgd_cross",
+      "source_currency": "JPY",
+      "target_currency": "USD",
+      "reference_mid_rate": 0.0065,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/jpy-to-usd-payout-fees/"
+    },
+    {
+      "slug": "jpy-to-cny-payout-fees",
+      "group": "aud_cad_sgd_cross",
+      "source_currency": "JPY",
+      "target_currency": "CNY",
+      "reference_mid_rate": 0.0471,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/jpy-to-cny-payout-fees/"
+    },
+    {
+      "slug": "cad-to-cny-payout-fees",
+      "group": "aud_cad_sgd_cross",
+      "source_currency": "CAD",
+      "target_currency": "CNY",
+      "reference_mid_rate": 5.22,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/cad-to-cny-payout-fees/"
     }
   ]
 }
