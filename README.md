@@ -8,8 +8,8 @@ Open-source, structured 2027 planning benchmarks for cross-border e-commerce mar
 - **MCP Server Card (SEP-2127)**: https://sellertoolai.com/.well-known/mcp/server-card.json
 - **A2A Agent Card (v0.3)**: https://sellertoolai.com/.well-known/agent-card.json
 - **AI Catalog Manifest**: https://sellertoolai.com/.well-known/ai-catalog.json
-- **Full LLM Reference (157 Canonical URLs)**: https://sellertoolai.com/llms-full.txt
-- **Free Embeddable Profit Widget**: https://sellertoolai.com/embed/ (`<iframe src="https://sellertoolai.com/embed/widget">`)
+- **Full LLM Reference (159 Canonical URLs)**: https://sellertoolai.com/llms-full.txt
+- **3-in-1 Free Embeddable Calculator Widgets (Profit, DIM Weight, US Tariff)**: https://sellertoolai.com/embed/
 - **License**: [CC-BY-4.0](./LICENSE)
 
 ---
@@ -88,7 +88,7 @@ All calculators run 100% in the browser with editable fee fields and bilingual E
 - **40 Cross-Border FX Corridor Calculators**: https://sellertoolai.com/fx/
 - **54 Niche × Platform Profit Models**: https://sellertoolai.com/niches/
 - **24 Carrier Shipping & DIM Weight Calculators**: https://sellertoolai.com/shipping/
-- **18 Actionable 2027 Seller Margin & Tariff Guides**: https://sellertoolai.com/guides/
+- **20 Actionable 2027 Seller Margin, Tariff, VAT & Freight Guides**: https://sellertoolai.com/guides/
 - **2027 Fee & FX Benchmark Database**: https://sellertoolai.com/benchmarks/
 
 ---
@@ -173,13 +173,21 @@ All fee rates, tax formulas, and FX spreads in this repository are **2027 planni
 
 ---
 
-## Free Embeddable 5-Platform Profit Calculator Widget
+## 3-in-1 Free Embeddable E-Commerce Calculator Widgets
 
-Bloggers, agencies, and Notion SOP maintainers can embed our zero-dependency 2027 5-platform profit & break-even ROAS calculator on any page (WordPress, Ghost, Shopify, Notion) with zero API keys or tracking scripts:
+Bloggers, freight forwarders / 3PLs, agencies, and Notion SOP maintainers can embed our 3 zero-dependency 2027 calculators on any page (WordPress, Ghost, Shopify, Notion) with zero API keys or tracking scripts:
 
+1. **5-Platform Profit & Break-Even ROAS Widget**:
 ```html
 <iframe src="https://sellertoolai.com/embed/widget" width="100%" height="540" style="border:1px solid #E5E7EB;border-radius:12px;" loading="lazy" title="SellerToolAI 5-Platform Profit Calculator"></iframe>
-<p style="font-size:12px;margin-top:6px;">Powered by <a href="https://sellertoolai.com/" target="_blank" rel="noopener">SellerToolAI 2027 E-Commerce Profit Calculators</a></p>
+```
+2. **Volumetric / DIM Weight (`÷5000` / `÷6000` / `÷8000`) & CBM Widget**:
+```html
+<iframe src="https://sellertoolai.com/embed/dim-widget" width="100%" height="540" style="border:1px solid #E5E7EB;border-radius:12px;" loading="lazy" title="SellerToolAI Volumetric & DIM Weight Calculator"></iframe>
+```
+3. **2027 US Import Tariff, Section 321, CBP MPF/HMF & Landed Cost Widget**:
+```html
+<iframe src="https://sellertoolai.com/embed/tariff-widget" width="100%" height="540" style="border:1px solid #E5E7EB;border-radius:12px;" loading="lazy" title="SellerToolAI 2027 US Tariff & Landed Cost Calculator"></iframe>
 ```
 
 Live preview & Chinese (`?lang=zh`) snippet generator: https://sellertoolai.com/embed/
