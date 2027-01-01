@@ -18,7 +18,7 @@ Open-source, structured 2027 planning benchmarks for cross-border e-commerce mar
 | File | Format | Description |
 | :--- | :--- | :--- |
 | [`data/platform_fees_2027.json`](./data/platform_fees_2027.json) | JSON | Structured 2027 fee schedules for Amazon FBA (US/UK/DE/JP), TikTok Shop (US/UK/SEA), Temu (Semi-Managed & Fully-Managed), Shopee (PH/MY/SG/TH/BR), and Shopify (Basic/Grow/Advanced). |
-| [`data/fx_payout_spreads_2027.json`](./data/fx_payout_spreads_2027.json) | JSON | Explicit fees, hidden FX spreads, and fixed wire fees across Wise Business, Payoneer/Airwallex, Bank SWIFT, and PayPal, plus 32 major cross-border payout corridors across 19 currencies. |
+| [`data/fx_payout_spreads_2027.json`](./data/fx_payout_spreads_2027.json) | JSON | Explicit fees, hidden FX spreads, and fixed wire fees across Wise Business, Payoneer/Airwallex, Bank SWIFT, and PayPal, plus 40 live cross-border payout corridors across 19 currencies (`https://sellertoolai.com/fx/`). |
 | [`data/platform_fees_2027.csv`](./data/platform_fees_2027.csv) | CSV | Flat summary table ready for `pandas`, R, SQL, or spreadsheet analysis. |
 | [`data/shipping_divisors_2027.json`](./data/shipping_divisors_2027.json) | JSON | 2027 carrier dimensional weight divisors (DHL Express, FedEx/UPS, USPS, China Air DDP/FBA, Sea DDP) and FCL container capacity specs (`20GP` / `40GP` / `40HQ`). |
 
@@ -48,7 +48,7 @@ Open-source, structured 2027 planning benchmarks for cross-border e-commerce mar
 | **Bank SWIFT Wire** | ~0.15% | 2.5% | $35 / wire | Traditional international corporate wires |
 | **PayPal Cross-Border** | 0.0% | 3.5% | $35 / payout | Standard PayPal cross-border withdrawals |
 
-Reference mid-market rates across 32 major corridors (`USD→AUD`, `USD→CNY`, `USD→GBP`, `USD→EUR`, `USD→CAD`, `USD→PHP`, `USD→MYR`, `USD→SGD`, `USD→THB`, `USD→BRL`, `USD→JPY`, `EUR→CNY`, `GBP→CNY`, `EUR→USD`, `GBP→USD`, `AUD→USD`, `AUD→CNY`, `CAD→USD`, `SGD→USD`, `EUR→GBP`, `USD→INR`, `USD→VND`, `USD→IDR`, `USD→MXN`, `USD→HKD`, `USD→KRW`, `USD→TWD`, `GBP→EUR`, `EUR→AUD`, `JPY→USD`, `JPY→CNY`, `CAD→CNY`) are included in [`data/fx_payout_spreads_2027.json`](./data/fx_payout_spreads_2027.json).
+Live daily mid-market rates across **40 major corridors (19 currencies)** — covering `USD`, `EUR`, `GBP`, `CNY`, `HKD`, `JPY`, `AUD`, `CAD`, `SGD`, `INR`, `VND`, `IDR`, `MXN`, `KRW`, `TWD`, `PHP`, `MYR`, `THB`, `BRL` — are available at https://sellertoolai.com/fx/ (paired with 54 niche profit calculators at https://sellertoolai.com/niches/ and 24 shipping/DIM lanes at https://sellertoolai.com/shipping/) and in [`data/fx_payout_spreads_2027.json`](./data/fx_payout_spreads_2027.json).
 
 ---
 
