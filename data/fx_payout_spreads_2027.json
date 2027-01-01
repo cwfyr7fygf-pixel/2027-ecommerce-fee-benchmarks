@@ -339,6 +339,78 @@
       "reference_mid_rate": 5.22,
       "payouts_per_month": 2,
       "calculator_url": "https://sellertoolai.com/fx/cad-to-cny-payout-fees/"
+    },
+    {
+      "slug": "eur-to-inr-payout-fees",
+      "group": "aud_cad_sgd_cross",
+      "source_currency": "EUR",
+      "target_currency": "INR",
+      "reference_mid_rate": 92.9,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/eur-to-inr-payout-fees/"
+    },
+    {
+      "slug": "gbp-to-inr-payout-fees",
+      "group": "aud_cad_sgd_cross",
+      "source_currency": "GBP",
+      "target_currency": "INR",
+      "reference_mid_rate": 108.2,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/gbp-to-inr-payout-fees/"
+    },
+    {
+      "slug": "aud-to-inr-payout-fees",
+      "group": "aud_cad_sgd_cross",
+      "source_currency": "AUD",
+      "target_currency": "INR",
+      "reference_mid_rate": 55.5,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/aud-to-inr-payout-fees/"
+    },
+    {
+      "slug": "cad-to-inr-payout-fees",
+      "group": "aud_cad_sgd_cross",
+      "source_currency": "CAD",
+      "target_currency": "INR",
+      "reference_mid_rate": 61.5,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/cad-to-inr-payout-fees/"
+    },
+    {
+      "slug": "eur-to-hkd-payout-fees",
+      "group": "aud_cad_sgd_cross",
+      "source_currency": "EUR",
+      "target_currency": "HKD",
+      "reference_mid_rate": 8.46,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/eur-to-hkd-payout-fees/"
+    },
+    {
+      "slug": "gbp-to-hkd-payout-fees",
+      "group": "aud_cad_sgd_cross",
+      "source_currency": "GBP",
+      "target_currency": "HKD",
+      "reference_mid_rate": 9.85,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/gbp-to-hkd-payout-fees/"
+    },
+    {
+      "slug": "eur-to-jpy-payout-fees",
+      "group": "aud_cad_sgd_cross",
+      "source_currency": "EUR",
+      "target_currency": "JPY",
+      "reference_mid_rate": 167.4,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/eur-to-jpy-payout-fees/"
+    },
+    {
+      "slug": "hkd-to-cny-payout-fees",
+      "group": "aud_cad_sgd_cross",
+      "source_currency": "HKD",
+      "target_currency": "CNY",
+      "reference_mid_rate": 0.932,
+      "payouts_per_month": 2,
+      "calculator_url": "https://sellertoolai.com/fx/hkd-to-cny-payout-fees/"
     }
   ]
 }
