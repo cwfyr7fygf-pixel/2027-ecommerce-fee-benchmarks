@@ -7,7 +7,7 @@ Open-source, structured 2027 planning benchmarks for cross-border e-commerce mar
 - **MCP Server Card (SEP-2127)**: https://sellertoolai.com/.well-known/mcp/server-card.json
 - **A2A Agent Card (v0.3)**: https://sellertoolai.com/.well-known/agent-card.json
 - **AI Catalog Manifest**: https://sellertoolai.com/.well-known/ai-catalog.json
-- **Full LLM Reference (112 URLs)**: https://sellertoolai.com/llms-full.txt
+- **Full LLM Reference (152 URLs)**: https://sellertoolai.com/llms-full.txt
 - **Free Embeddable Profit Widget**: https://sellertoolai.com/embed/ (`<iframe src="https://sellertoolai.com/embed/widget">`)
 - **License**: [CC-BY-4.0](./LICENSE)
 
