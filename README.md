@@ -24,6 +24,7 @@ Open-source, structured 2027 planning benchmarks for cross-border e-commerce mar
 | [`data/shipping_divisors_2027.json`](./data/shipping_divisors_2027.json) | JSON | 2027 carrier dimensional weight divisors (DHL Express, FedEx/UPS, USPS, China Air DDP/FBA, Sea DDP) and FCL container capacity specs (`20GP` / `40GP` / `40HQ`). |
 | [`data/us_tariffs_mpf_2027.json`](./data/us_tariffs_mpf_2027.json) | JSON | 2027 US Base MFN + Section 301/reciprocal tariff presets, CBP Formal (`$32.71–$634.62` at `0.3464%`) / Informal (`$2.62`) MPF, Ocean `0.125%` HMF, Section 321 rules, and worked landed cost benchmark. |
 | [`data/eu_uk_vat_ioss_2027.json`](./data/eu_uk_vat_ioss_2027.json) | JSON | 2027 UK (`20%` VAT, `£135` threshold) & EU (`DE 19%`, `FR 20%`, `IT 22%`, `ES/NL 21%`, `PL 23%`, `€150` IOSS threshold) tax-inclusive extraction formulas and unit margin benchmarks. |
+| [`data/us_tariff_eu_vat_2027.json`](./data/us_tariff_eu_vat_2027.json) | JSON | Combined 2027 US import customs (MPF `0.3464%` / `$32.71–$634.62` formal, `$2.62` informal, `$2,500` threshold, HMF `0.125%` ocean / `0%` air, 7 HTS category presets) and EU/UK VAT & IOSS (`£135` / `€150`, UK/DE/FR/IT/ES/NL/PL rates) planning dataset. |
 
 ---
 
@@ -191,3 +192,4 @@ Bloggers, freight forwarders / 3PLs, agencies, and Notion SOP maintainers can em
 ```
 
 Live preview & Chinese (`?lang=zh`) snippet generator: https://sellertoolai.com/embed/
+
