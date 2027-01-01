@@ -16,6 +16,7 @@ Open-source, structured 2027 planning benchmarks for cross-border e-commerce mar
 | [`data/platform_fees_2027.json`](./data/platform_fees_2027.json) | JSON | Structured 2027 fee schedules for Amazon FBA (US/UK/DE/JP), TikTok Shop (US/UK/SEA), Temu (Semi-Managed & Fully-Managed), Shopee (PH/MY/SG/TH/BR), and Shopify (Basic/Grow/Advanced). |
 | [`data/fx_payout_spreads_2027.json`](./data/fx_payout_spreads_2027.json) | JSON | Explicit fees, hidden FX spreads, and fixed wire fees across Wise Business, Payoneer/Airwallex, Bank SWIFT, and PayPal, plus 20 major cross-border payout corridors. |
 | [`data/platform_fees_2027.csv`](./data/platform_fees_2027.csv) | CSV | Flat summary table ready for `pandas`, R, SQL, or spreadsheet analysis. |
+| [`data/shipping_divisors_2027.json`](./data/shipping_divisors_2027.json) | JSON | 2027 carrier dimensional weight divisors (DHL Express, FedEx/UPS, USPS, China Air DDP/FBA, Sea DDP) and FCL container capacity specs (`20GP` / `40GP` / `40HQ`). |
 
 ---
 
@@ -47,6 +48,21 @@ Reference mid-market rates across 20 major corridors (`USD→CNY`, `USD→AUD`, 
 
 ---
 
+## 2027 Shipping & Dimensional Weight Divisors
+
+| Carrier / Freight Lane | Metric Divisor (`cm³/kg`) | Imperial Divisor (`in³/lb`) | 1 CBM Equivalent | Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| **DHL Express** | `÷5000` | `÷139` | 200 kg | International air express courier |
+| **FedEx / UPS** | `÷5000` | `÷139` | 200 kg | US domestic (`÷139`) & international (`÷5000`) |
+| **USPS** | — | `÷166` | — | Applies to packages `> 1,728 in³` (`1 cu ft`) |
+| **China→US/UK/EU/AU Air DDP & FBA** | `÷6000` | `÷166` | 167 kg | Dedicated Air DDP & Amazon FBA freight lines |
+| **Sea DDP (LCL / FBA Ocean)** | `÷8000` | — | 125 kg | Ocean DDP forwarder volumetric benchmark |
+
+- **FCL Container Loadable Capacity**: `20GP` **28 CBM** · `40GP` **58 CBM** · `40HQ` **68 CBM** (full specs in [`data/shipping_divisors_2027.json`](./data/shipping_divisors_2027.json)).
+- **Interactive Tools**: [2027 Cross-Border Shipping & Freight Hub](https://sellertoolai.com/shipping/) · [Volumetric Weight & FBA Size Tier Calculator](https://sellertoolai.com/volumetric-weight-calculator/).
+
+---
+
 ## Interactive Online Calculators (Free, Browser-Local)
 
 All calculators run 100% in the browser with editable fee fields and bilingual EN/ZH support:
@@ -57,11 +73,18 @@ All calculators run 100% in the browser with editable fee fields and bilingual E
 - **Temu Semi-Managed & Fully-Managed Calculator**: https://sellertoolai.com/temu-profit-calculator/
 - **Shopee Multi-Site Profit Calculator (MY 8% SST / BR / SEA)**: https://sellertoolai.com/shopee-profit-calculator/
 - **Shopify DTC Profit & Break-Even ROAS Calculator**: https://sellertoolai.com/shopify-roas-calculator/
+- **2027 Shipping & Freight Rate Hub**: https://sellertoolai.com/shipping/
 - **Volumetric Weight & FBA Size Tier Calculator**: https://sellertoolai.com/volumetric-weight-calculator/
 - **Cross-Border FX & Payout Fee Calculator**: https://sellertoolai.com/fx-payout-fee-calculator/
 - **20 Cross-Border FX Corridor Calculators**: https://sellertoolai.com/fx/
 - **24 Niche x Platform Profit Models**: https://sellertoolai.com/niches/
 - **2027 Fee & FX Benchmark Database**: https://sellertoolai.com/benchmarks/
+
+---
+
+## Free Chrome Sidebar Extension (Manifest V3)
+
+Run instant 5-platform profit, break-even ROAS, and volumetric weight checks directly alongside Amazon, TikTok Shop, Temu, Shopee, and Shopify product pages with the **SellerToolAI Chrome Sidebar Extension (Manifest V3)** — 100% free, zero-account, and privacy-first (all calculations run locally in the browser): https://sellertoolai.com/extension/
 
 ---
 
