@@ -1,0 +1,44 @@
+{
+  "dataset": "2027 EU & UK VAT, £135 / €150 IOSS Threshold & Marketplace Unit Margin Benchmarks",
+  "version": "2027.1",
+  "last_updated": "2027-01-01",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "SellerToolAI",
+    "url": "https://sellertoolai.com",
+    "calculator_url": "https://sellertoolai.com/eu-uk-vat-ioss-calculator/",
+    "mcp_endpoint": "https://sellertoolai.com/mcp",
+    "mcp_tool_name": "calc_eu_uk_vat_ioss_margin"
+  },
+  "core_formulas": {
+    "ex_vat_revenue_from_inclusive_price": "IncVatPrice / (1 + VatRate)",
+    "output_vat_from_inclusive_price": "IncVatPrice - (IncVatPrice / (1 + VatRate)) = IncVatPrice * VatRate / (1 + VatRate)",
+    "marketplace_channel_fee_rule": "Amazon UK/EU and TikTok Shop UK charge referral percentages on the full VAT-inclusive customer price (IncVatPrice * ChannelFeePct).",
+    "net_profit": "ExVatRevenue - LandedCogs - ChannelFee - AdSpend - UnrecoverableImportVat"
+  },
+  "countries": {
+    "UK": { "currency": "GBP", "standard_vat_pct": 20.0, "tax_name": "VAT", "checkout_vat_threshold_ex_vat": 135.0, "scheme": "UK £135 Marketplace / Seller Checkout VAT Rule" },
+    "DE": { "currency": "EUR", "standard_vat_pct": 19.0, "tax_name": "MwSt", "checkout_vat_threshold_ex_vat": 150.0, "scheme": "EU IOSS (<= €150 Ex-VAT)" },
+    "FR": { "currency": "EUR", "standard_vat_pct": 20.0, "tax_name": "TVA", "checkout_vat_threshold_ex_vat": 150.0, "scheme": "EU IOSS (<= €150 Ex-VAT)" },
+    "IT": { "currency": "EUR", "standard_vat_pct": 22.0, "tax_name": "IVA", "checkout_vat_threshold_ex_vat": 150.0, "scheme": "EU IOSS (<= €150 Ex-VAT)" },
+    "ES": { "currency": "EUR", "standard_vat_pct": 21.0, "tax_name": "IVA", "checkout_vat_threshold_ex_vat": 150.0, "scheme": "EU IOSS (<= €150 Ex-VAT)" },
+    "NL": { "currency": "EUR", "standard_vat_pct": 21.0, "tax_name": "BTW", "checkout_vat_threshold_ex_vat": 150.0, "scheme": "EU IOSS (<= €150 Ex-VAT)" },
+    "PL": { "currency": "EUR", "standard_vat_pct": 23.0, "tax_name": "VAT", "checkout_vat_threshold_ex_vat": 150.0, "scheme": "EU IOSS (<= €150 Ex-VAT)" }
+  },
+  "worked_example_uk_29_99_gbp": {
+    "inc_vat_price_gbp": 29.99,
+    "vat_rate_pct": 20.0,
+    "output_vat_gbp": 5.00,
+    "ex_vat_revenue_gbp": 24.99,
+    "landed_cogs_gbp": 8.50,
+    "combined_channel_fee_pct_on_inc_vat": 27.0,
+    "channel_fee_gbp": 8.10,
+    "tacos_ad_pct_on_inc_vat": 12.0,
+    "ad_spend_gbp": 3.60,
+    "net_profit_gbp": 4.79,
+    "net_margin_pct_of_inc_vat": 16.0,
+    "break_even_acos_pct": 28.0,
+    "break_even_roas": 3.57
+  }
+}
