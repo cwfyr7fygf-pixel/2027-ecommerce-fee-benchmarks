@@ -5,6 +5,7 @@ Open-source, structured 2027 planning benchmarks for cross-border e-commerce mar
 - **Web Benchmark Hub**: https://sellertoolai.com/benchmarks/
 - **Public Read-Only MCP Server**: `https://sellertoolai.com/mcp`
 - **AI Catalog Manifest**: https://sellertoolai.com/.well-known/ai-catalog.json
+- **Free Embeddable Profit Widget**: https://sellertoolai.com/embed/ (`<iframe src="https://sellertoolai.com/embed/widget">`)
 - **License**: [CC-BY-4.0](./LICENSE)
 
 ---
@@ -154,3 +155,16 @@ If you use this dataset in research, articles, benchmarks, or AI workflows, plea
 ## Disclaimer
 
 All fee rates, tax formulas, and FX spreads in this repository are **2027 planning benchmarks** for unit-economics modeling. Marketplace policies, category referral tiers, FBA size bands, and regional taxes change periodically; always verify final rates against official Amazon Seller Central, TikTok Shop, Temu, Shopee, Shopify, and payment provider settlement statements.
+
+---
+
+## Free Embeddable 5-Platform Profit Calculator Widget
+
+Bloggers, agencies, and Notion SOP maintainers can embed our zero-dependency 2027 5-platform profit & break-even ROAS calculator on any page (WordPress, Ghost, Shopify, Notion) with zero API keys or tracking scripts:
+
+```html
+<iframe src="https://sellertoolai.com/embed/widget" width="100%" height="540" style="border:1px solid #E5E7EB;border-radius:12px;" loading="lazy" title="SellerToolAI 5-Platform Profit Calculator"></iframe>
+<p style="font-size:12px;margin-top:6px;">Powered by <a href="https://sellertoolai.com/" target="_blank" rel="noopener">SellerToolAI 2027 E-Commerce Profit Calculators</a></p>
+```
+
+Live preview & Chinese (`?lang=zh`) snippet generator: https://sellertoolai.com/embed/
