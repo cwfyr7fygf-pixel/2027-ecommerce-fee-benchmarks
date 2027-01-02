@@ -1,0 +1,74 @@
+{
+  "dataset": "2027 Cross-Border Inventory Cashflow, Reorder Point (ROP) & Working Capital Benchmarks",
+  "version": "2027.1",
+  "license": "CC-BY-4.0",
+  "publisher": "SellerToolAI",
+  "canonical_url": "https://sellertoolai.com/inventory-cashflow-reorder-calculator/",
+  "mcp_tool": "calc_inventory_cashflow_reorder",
+  "mcp_endpoint": "https://sellertoolai.com/mcp",
+  "updated": "2027-01-02",
+  "lead_time_presets_days": [
+    {
+      "id": "ocean_ddp",
+      "label": "China to US Ocean DDP",
+      "production_days": 15,
+      "transit_days": 35,
+      "total_lead_time_days": 50,
+      "recommended_safety_stock_days": 28,
+      "typical_freight_usd_per_kg": 1.65
+    },
+    {
+      "id": "air_ddp",
+      "label": "China to US Air DDP",
+      "production_days": 12,
+      "transit_days": 12,
+      "total_lead_time_days": 24,
+      "recommended_safety_stock_days": 28,
+      "typical_freight_usd_per_kg": 6.80
+    },
+    {
+      "id": "us_3pl_replenishment",
+      "label": "US 3PL to FBA Domestic Replenishment",
+      "production_days": 3,
+      "transit_days": 14,
+      "total_lead_time_days": 17,
+      "recommended_safety_stock_days": 28,
+      "typical_freight_usd_per_kg": 0.45
+    },
+    {
+      "id": "q4_peak_ocean",
+      "label": "Q4 Peak Ocean DDP (Oct-Dec Congestion)",
+      "production_days": 20,
+      "transit_days": 45,
+      "total_lead_time_days": 65,
+      "recommended_safety_stock_days": 30,
+      "typical_freight_usd_per_kg": 2.15
+    }
+  ],
+  "amazon_low_inventory_level_fee_2027": {
+    "historical_days_of_supply_threshold": 28,
+    "standard_size_typical_surcharge_usd_per_unit": 0.32,
+    "range_usd_per_unit": [0.32, 0.89],
+    "waiver_path": "Amazon Warehousing & Distribution (AWD) auto-replenishment >= 70%"
+  },
+  "supplier_payment_terms": [
+    { "id": "upfront_100", "label": "100% Upfront", "supplier_credit_days": 0 },
+    { "id": "deposit_30_70", "label": "30% Deposit / 70% Before Shipment", "supplier_credit_days": 10 },
+    { "id": "net_30", "label": "Net-30 After Shipment", "supplier_credit_days": 30 }
+  ],
+  "formulas": {
+    "reorder_point_units": "ceil(daily_sales * (production_days + transit_days + safety_stock_days))",
+    "cash_conversion_cycle_days": "total_lead_time_days + (safety_stock_days + batch_days / 2) + payout_hold_days - supplier_credit_days",
+    "peak_working_capital_usd": "max(po_total_cost, daily_sales * unit_landed_cost * max(ccc_days, 1))",
+    "annualized_rowc_pct": "(daily_sales * 365 * unit_net_profit) / peak_working_capital_usd * 100"
+  },
+  "worked_benchmark_sku": {
+    "daily_sales_units": 30,
+    "unit_landed_cost_usd": 8.50,
+    "unit_net_profit_usd": 6.50,
+    "payout_hold_days": 14,
+    "ocean_ddp_50d_rop_units": 2340,
+    "air_ddp_24d_rop_units": 1560,
+    "net_30_cash_freed_usd": 7650.00
+  }
+}
