@@ -1,0 +1,208 @@
+{
+  "dataset": "2027 Western E-Commerce Marketplaces Fee Benchmarks (Walmart WFS vs. Amazon FBA, Etsy & eBay)",
+  "version": "2027.2",
+  "last_verified": "2027-01-02",
+  "license": "CC-BY-4.0",
+  "maintainer": "SellerToolAI (https://sellertoolai.com)",
+  "mcp_server": {
+    "endpoint": "https://sellertoolai.com/mcp",
+    "version": "1.5.0",
+    "auth": "none",
+    "tools": [
+      "compare_walmart_wfs_vs_amazon_fba",
+      "calc_etsy_profit_and_offsite_ads",
+      "calc_ebay_seller_fees_and_profit",
+      "get_2027_platform_benchmarks"
+    ]
+  },
+  "calculators": {
+    "walmart_wfs_vs_amazon_fba": "https://sellertoolai.com/walmart-wfs-vs-amazon-fba-calculator/",
+    "etsy_profit_and_offsite_ads": "https://sellertoolai.com/etsy-profit-calculator/",
+    "ebay_seller_fees": "https://sellertoolai.com/ebay-fee-calculator/",
+    "benchmarks_hub": "https://sellertoolai.com/benchmarks/"
+  },
+  "walmart_wfs_vs_amazon_fba_2027": {
+    "currency": "USD",
+    "calculator_url": "https://sellertoolai.com/walmart-wfs-vs-amazon-fba-calculator/",
+    "guide_url": "https://sellertoolai.com/guides/walmart-wfs-vs-amazon-fba-fees-profit-2027/",
+    "surcharges_per_unit_usd": {
+      "walmart_wfs": {
+        "inbound_placement_fee": 0,
+        "low_inventory_level_fee": 0,
+        "monthly_storage_baseline": 0.18
+      },
+      "amazon_fba": {
+        "inbound_placement_fee_baseline": 0.27,
+        "low_inventory_level_fee_baseline": 0.32,
+        "monthly_storage_baseline": 0.22
+      }
+    },
+    "weight_tiers": [
+      {
+        "tier": "tier_1lb",
+        "label": "<= 1 lb",
+        "wfs_fulfillment_usd": 3.45,
+        "fba_fulfillment_usd": 4.75,
+        "base_savings_usd": 1.3,
+        "full_savings_with_surcharges_usd": 1.93
+      },
+      {
+        "tier": "tier_2lb",
+        "label": "1 - 2 lb",
+        "wfs_fulfillment_usd": 4.95,
+        "fba_fulfillment_usd": 5.85,
+        "base_savings_usd": 0.9,
+        "full_savings_with_surcharges_usd": 1.53
+      },
+      {
+        "tier": "tier_3lb",
+        "label": "2 - 3 lb",
+        "wfs_fulfillment_usd": 5.45,
+        "fba_fulfillment_usd": 6.45,
+        "base_savings_usd": 1,
+        "full_savings_with_surcharges_usd": 1.63
+      },
+      {
+        "tier": "tier_5lb",
+        "label": "3 - 5 lb",
+        "wfs_fulfillment_usd": 6.45,
+        "fba_fulfillment_usd": 7.25,
+        "base_savings_usd": 0.8,
+        "full_savings_with_surcharges_usd": 1.43
+      },
+      {
+        "tier": "tier_10lb",
+        "label": "5 - 10 lb",
+        "wfs_fulfillment_usd": 8.95,
+        "fba_fulfillment_usd": 9.65,
+        "base_savings_usd": 0.7,
+        "full_savings_with_surcharges_usd": 1.33
+      }
+    ],
+    "category_referral_rates_pct": {
+      "home_kitchen": {
+        "walmart": 15,
+        "amazon": 15
+      },
+      "apparel": {
+        "walmart": 15,
+        "amazon": 17
+      },
+      "electronics": {
+        "walmart": 8,
+        "amazon": 8
+      },
+      "beauty": {
+        "walmart": 15,
+        "amazon": 15
+      },
+      "toys": {
+        "walmart": 15,
+        "amazon": 15
+      },
+      "pet": {
+        "walmart": 15,
+        "amazon": 15
+      },
+      "supplements": {
+        "walmart": 15,
+        "amazon": 15
+      }
+    }
+  },
+  "etsy_2027": {
+    "currency": "USD",
+    "calculator_url": "https://sellertoolai.com/etsy-profit-calculator/",
+    "core_fees": {
+      "listing_fee_usd": 0.2,
+      "listing_duration_months": 4,
+      "transaction_fee_pct": 6.5,
+      "transaction_fee_applies_to_shipping": true,
+      "currency_conversion_markup_pct": 2.5
+    },
+    "etsy_payments_by_region": {
+      "US": {
+        "pct": 3,
+        "fixed_usd": 0.25
+      },
+      "CA": {
+        "pct": 3,
+        "fixed_usd": 0.25
+      },
+      "AU": {
+        "pct": 3,
+        "fixed_usd": 0.25
+      },
+      "UK": {
+        "pct": 4,
+        "fixed_usd": 0.25
+      },
+      "EU": {
+        "pct": 4,
+        "fixed_usd": 0.33
+      }
+    },
+    "offsite_ads": {
+      "under_10k_trailing_12m_pct": 15,
+      "under_10k_opt_out_allowed": true,
+      "over_10k_trailing_12m_pct": 12,
+      "over_10k_mandatory": true,
+      "per_order_cap_usd": 100,
+      "attribution_window_days": 30
+    }
+  },
+  "ebay_us_managed_payments_2027": {
+    "currency": "USD",
+    "calculator_url": "https://sellertoolai.com/ebay-fee-calculator/",
+    "fee_basis": "Total Amount of the Sale (Item Price + Buyer-Paid Shipping + Buyer Sales Tax)",
+    "per_order_fixed_fee_usd": {
+      "orders_lte_10_usd": 0.3,
+      "orders_gt_10_usd": 0.4
+    },
+    "category_fvf_schedules_pct": {
+      "standard": {
+        "label": "Most Categories (Home, Toys, Auto Parts)",
+        "no_store_pct": 13.25,
+        "basic_store_plus_pct": 12.35
+      },
+      "electronics": {
+        "label": "Computers, Tablets & Consumer Electronics",
+        "no_store_pct": 13.25,
+        "basic_store_plus_pct": 9
+      },
+      "books_media": {
+        "label": "Books, Movies & Music",
+        "no_store_pct": 14.95,
+        "basic_store_plus_pct": 14.95
+      },
+      "sneakers": {
+        "label": "Athletic Shoes / Sneakers",
+        "no_store_pct": 13.25,
+        "basic_store_plus_pct": 12.35,
+        "at_or_above_150_usd_pct": 8
+      },
+      "guitars": {
+        "label": "Guitars & Basses",
+        "no_store_pct": 6.35,
+        "basic_store_plus_pct": 6.35
+      },
+      "handbags": {
+        "label": "Women's Bags & Luxury Handbags",
+        "no_store_pct": 15,
+        "basic_store_plus_pct": 13
+      },
+      "trading_cards": {
+        "label": "Trading Cards & Collectibles",
+        "no_store_pct": 13.25,
+        "basic_store_plus_pct": 12.35
+      }
+    },
+    "discounts_and_surcharges": {
+      "top_rated_seller_plus_fvf_discount_pct": 10,
+      "promoted_listings_standard_fee_basis": "Total Amount of the Sale (incl. shipping & sales tax)",
+      "cross_border_international_fee_pct": 1.65,
+      "managed_payments_fx_markup_up_to_pct": 3,
+      "wise_business_usd_conversion_est_pct": 0.45
+    }
+  }
+}

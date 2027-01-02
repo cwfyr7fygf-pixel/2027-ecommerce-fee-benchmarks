@@ -1,14 +1,15 @@
 # 2027 Cross-Border E-Commerce Fee & FX Benchmarks
 
-Open-source, structured 2027 planning benchmarks for cross-border e-commerce marketplace commissions, fulfillment fees, regional VAT/SST/JCT rules, and cross-border payout FX spreads. Maintained by [SellerToolAI](https://sellertoolai.com) and released under **CC BY 4.0**.
+Open-source, structured 2027 planning benchmarks for cross-border e-commerce marketplace commissions, fulfillment fees, regional VAT/SST/JCT rules, Western marketplace surcharges (Walmart WFS, Etsy, eBay), and cross-border payout FX spreads. Maintained by [SellerToolAI](https://sellertoolai.com) and released under **CC BY 4.0**.
 
 - **Web Benchmark Hub**: https://sellertoolai.com/benchmarks/
-- **Public Read-Only MCP Server (`v1.3.0`, 6 Tools)**: `https://sellertoolai.com/mcp` (includes `calc_us_tariff_landed_cost` & `calc_eu_uk_vat_ioss_margin`)
+- **Public Read-Only MCP Server (`v1.5.0`, 9 Zero-Auth Deterministic Tools)**: `https://sellertoolai.com/mcp`
+- **Western Marketplace Calculators**: [Walmart WFS vs. Amazon FBA](https://sellertoolai.com/walmart-wfs-vs-amazon-fba-calculator/) · [Etsy Profit & Offsite Ads](https://sellertoolai.com/etsy-profit-calculator/) · [eBay Seller Fees](https://sellertoolai.com/ebay-fee-calculator/)
 - **2027 US Tariff & EU/UK VAT Calculators**: https://sellertoolai.com/us-tariff-landed-cost-calculator/ · https://sellertoolai.com/eu-uk-vat-ioss-calculator/
 - **MCP Server Card (SEP-2127)**: https://sellertoolai.com/.well-known/mcp/server-card.json
 - **A2A Agent Card (v0.3)**: https://sellertoolai.com/.well-known/agent-card.json
 - **AI Catalog Manifest**: https://sellertoolai.com/.well-known/ai-catalog.json
-- **Full LLM Reference (159 Canonical URLs)**: https://sellertoolai.com/llms-full.txt
+- **Full LLM Reference (165 Canonical Pages)**: https://sellertoolai.com/llms-full.txt
 - **3-in-1 Free Embeddable Calculator Widgets (Profit, DIM Weight, US Tariff)**: https://sellertoolai.com/embed/
 - **License**: [CC-BY-4.0](./LICENSE)
 
@@ -18,6 +19,10 @@ Open-source, structured 2027 planning benchmarks for cross-border e-commerce mar
 
 | File | Format | Description |
 | :--- | :--- | :--- |
+| [`data/western_marketplaces_2027.json`](./data/western_marketplaces_2027.json) | JSON | Consolidated 2027 Western marketplace dataset: Walmart WFS vs. Amazon FBA weight tiers & surcharges (`$0.27` placement + `$0.32` low-inventory vs. `$0` WFS), Etsy Payments & Offsite Ads (`12%/15%`, `$100` cap, `2.5%` FX), and eBay US Managed Payments 7-category FVF schedules + `1.65%` international fee. |
+| [`data/walmart_wfs_vs_amazon_fba_2027.json`](./data/walmart_wfs_vs_amazon_fba_2027.json) | JSON | 2027 Walmart WFS vs. Amazon FBA US fulfillment fee weight tiers (`<=1 lb` to `5–10 lb`), Inbound Placement & Low-Inventory surcharges, and category referral rates. |
+| [`data/etsy_seller_fees_2027.json`](./data/etsy_seller_fees_2027.json) | JSON | 2027 Etsy `$0.20` listing fee, `6.5%` transaction fee, regional Etsy Payments (US/CA/AU/UK/EU), Offsite Ads (`12%/15%` `$100` cap), and `2.5%` currency conversion fee. |
+| [`data/ebay_seller_fees_2027.json`](./data/ebay_seller_fees_2027.json) | JSON | 2027 eBay US Managed Payments Final Value Fee rates, per-order fixed fees (`$0.30` / `$0.40`), TRS+ `10%` discount, and `1.65%` cross-border international fee. |
 | [`data/platform_fees_2027.json`](./data/platform_fees_2027.json) | JSON | Structured 2027 fee schedules for Amazon FBA (US/UK/DE/JP, incl. Inbound Placement & 28-day Low-Inventory fees), TikTok Shop (US/UK/SEA), Temu (Semi-Managed & Fully-Managed), Shopee (PH/MY/SG/TH/BR), and Shopify (Basic/Grow/Advanced). |
 | [`data/fx_payout_spreads_2027.json`](./data/fx_payout_spreads_2027.json) | JSON | Explicit fees, hidden FX spreads, and fixed wire fees across Wise Business, Payoneer/Airwallex, Bank SWIFT, and PayPal, plus 40 live cross-border payout corridors across 19 currencies (`https://sellertoolai.com/fx/`). |
 | [`data/platform_fees_2027.csv`](./data/platform_fees_2027.csv) | CSV | Flat summary table ready for `pandas`, R, SQL, or spreadsheet analysis. |
@@ -32,7 +37,10 @@ Open-source, structured 2027 planning benchmarks for cross-border e-commerce mar
 
 | Platform | Market / Plan | Referral / Blended Fee | Fixed / Fulfillment Fee | Tax / Surcharge Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **Amazon FBA** | US (1 lb Standard) | 15.0% (8% Electronics, 17% Apparel) | ~$4.75 FBA (12–16 oz); storage $0.78 / $2.40 Q4 per cu ft | ~$0.34 1-FC placement; $0.89 `<14d` low-inventory fee |
+| **Amazon FBA** | US (1 lb Standard) | 15.0% (8% Electronics, 17% Apparel) | ~$4.75 FBA (12–16 oz); storage $0.78 / $2.40 Q4 per cu ft | ~$0.27 inbound placement; ~$0.32 low-inventory fee baseline |
+| **Walmart WFS** | US (1 lb Standard) | 15.0% (8% Electronics, 15% Apparel) | $3.45 WFS (<= 1 lb); $0.18/unit monthly storage est. | **$0 Inbound Placement & $0 Low-Inventory fees** |
+| **Etsy** | US / UK / EU / CA / AU | 6.5% transaction + 3.0%–4.0% Etsy Payments | $0.20 listing (4 mo) + $0.25–$0.33 payment fixed | 12% (>=$10k mandatory) / 15% (<$10k optional) Offsite Ads ($100 cap); 2.5% FX |
+| **eBay** | US Managed Payments | 6.35%–15.0% across 7 categories (13.25% / 12.35% Store std) | $0.30 (<= $10) / $0.40 (> $10) per order | Assessed on **item + shipping + buyer sales tax**; 1.65% intl fee; 10% TRS+ discount |
 | **Amazon FBA** | UK / DE / JP | 15.0% (typical) | Regional FBA tier | UK 20% VAT, DE 19% VAT, JP 10% JCT (tax-inclusive) |
 | **TikTok Shop** | US / UK / SEA | 6.0% (US) / 5.0% (UK) / 4.0% (SEA) | $0 | Typical creator affiliate commission: 10%–20% |
 | **Temu** | Semi-Managed (US/EU) | ~8.0% blended est. | Seller pays local 3PL & last-mile | Typical 5% promo/return buffer |
@@ -71,12 +79,15 @@ Live daily mid-market rates across **40 major corridors (19 currencies)** — co
 
 ---
 
-## Interactive Online Calculators (10 Free Tools, Browser-Local)
+## Interactive Online Calculators (13 Free Tools, Browser-Local · 165 Canonical Pages)
 
-All calculators run 100% in the browser with editable fee fields and bilingual EN/ZH support:
+All 13 calculators run 100% locally in the browser with editable fee fields and bilingual EN/ZH support:
 
 - **5-Platform Profit Comparison Hub**: https://sellertoolai.com/
 - **Amazon FBA Profit Calculator (US/UK/DE/JP)**: https://sellertoolai.com/amazon-fba-calculator/
+- **Walmart WFS vs. Amazon FBA Profit & Fee Calculator**: https://sellertoolai.com/walmart-wfs-vs-amazon-fba-calculator/
+- **Etsy Seller Profit, Regional Payments & Offsite Ads Calculator**: https://sellertoolai.com/etsy-profit-calculator/
+- **eBay Seller Fee, 7-Category FVF & International Fee Calculator**: https://sellertoolai.com/ebay-fee-calculator/
 - **TikTok Shop Profit & GMV Max ROAS Calculator**: https://sellertoolai.com/tiktok-shop-profit-calculator/
 - **Temu Semi-Managed & Fully-Managed Calculator**: https://sellertoolai.com/temu-profit-calculator/
 - **Shopee Multi-Site Profit Calculator (MY 8% SST / BR / SEA)**: https://sellertoolai.com/shopee-profit-calculator/
@@ -89,7 +100,7 @@ All calculators run 100% in the browser with editable fee fields and bilingual E
 - **40 Cross-Border FX Corridor Calculators**: https://sellertoolai.com/fx/
 - **54 Niche × Platform Profit Models**: https://sellertoolai.com/niches/
 - **24 Carrier Shipping & DIM Weight Calculators**: https://sellertoolai.com/shipping/
-- **20 Actionable 2027 Seller Margin, Tariff, VAT & Freight Guides**: https://sellertoolai.com/guides/
+- **23 Actionable 2027 Seller Margin, Tariff, VAT & Freight Guides**: https://sellertoolai.com/guides/
 - **2027 Fee & FX Benchmark Database**: https://sellertoolai.com/benchmarks/
 
 ---
@@ -100,7 +111,7 @@ Run instant 5-platform profit & break-even ROAS, 19-currency Wise vs. SWIFT FX p
 
 ---
 
-## Public Read-Only MCP Server (`v1.3.0` — Zero-Auth, 6 Deterministic Tools)
+## Public Read-Only MCP Server (`v1.5.0` — Zero-Auth, 9 Deterministic Tools)
 
 SellerToolAI operates a free, read-only, deterministic **Model Context Protocol (MCP)** server over **Streamable HTTP** (`JSON-RPC 2.0`, no API key required, 60 req/min/IP).
 
@@ -111,14 +122,17 @@ SellerToolAI operates a free, read-only, deterministic **Model Context Protocol 
 - **A2A Agent Card (v0.3)**: https://sellertoolai.com/.well-known/agent-card.json
 - **AI Catalog Manifest (v0.9)**: https://sellertoolai.com/.well-known/ai-catalog.json
 
-### Exposed Deterministic Tools (6)
+### Exposed Deterministic Tools (9)
 
 1. `compare_5_platform_profit` — Compare 2027 unit net profit, net margin %, platform fees, break-even ROAS, and minimum price across Shopify Basic, TikTok Shop US, Temu Semi-Managed, Shopee MY/SG, and Amazon FBA US.
-2. `compare_fx_payout_fees` — Calculate explicit fees, hidden FX spreads, monthly net landed payout, and annual savings across Wise Business, Payoneer/Airwallex, Bank SWIFT, and PayPal across 19 currencies and 40 corridors.
-3. `calc_volumetric_weight` — Compute CBM, volumetric weight, chargeable weight, and freight savings across `÷5000` (Express), `÷6000` (Air DDP/FBA/Temu), and `÷8000` (Sea DDP).
-4. `calc_us_tariff_landed_cost` — Compute 2027 US Base MFN + Section 301/reciprocal tariffs on factory FOB value, CBP Formal (`$32.71–$634.62` at `0.3464%`) / Informal (`$2.62`) MPF, Ocean `0.125%` HMF, brokerage, freight, and true landed unit cost.
-5. `calc_eu_uk_vat_ioss_margin` — Compute 2027 UK (`20%` VAT, `£135` threshold) & EU (`DE 19%`, `FR 20%`, `IT 22%`, `ES/NL 21%`, `PL 23%`, `€150` IOSS threshold) tax-inclusive VAT extraction, marketplace referral fee on VAT-inclusive price, import VAT reclaimability, unit net profit, and break-even ROAS/ACOS.
-6. `get_2027_platform_benchmarks` — Retrieve structured 2027 commission, FBA size tier & placement/low-inventory fee, US tariff/MPF/HMF, EU/UK VAT & IOSS, SEA SST, and FX spread planning benchmarks.
+2. `compare_walmart_wfs_vs_amazon_fba` — Compare 2027 Walmart WFS vs. Amazon FBA US unit net profit, margin, weight-tier fulfillment fees, and Amazon Inbound Placement (`$0.27`) & Low-Inventory (`$0.32`) surcharges vs. WFS `$0`.
+3. `calc_etsy_profit_and_offsite_ads` — Model 2027 Etsy `$0.20` listing fee, `6.5%` transaction fee, regional Etsy Payments (US/CA/AU/UK/EU), `12%/15%` Offsite Ads (`$100` cap), and `2.5%` FX conversion markup.
+4. `calc_ebay_seller_fees_and_profit` — Compute 2027 eBay US Managed Payments fees across 7 category FVF schedules, sales-tax inclusive fee basis, Store & TRS+ `10%` discounts, Promoted Listings Standard, and `1.65%` international fee.
+5. `compare_fx_payout_fees` — Calculate explicit fees, hidden FX spreads, monthly net landed payout, and annual savings across Wise Business, Payoneer/Airwallex, Bank SWIFT, and PayPal across 19 currencies and 40 corridors.
+6. `calc_volumetric_weight` — Compute CBM, volumetric weight, chargeable weight, and freight savings across `÷5000` (Express), `÷6000` (Air DDP/FBA/Temu), and `÷8000` (Sea DDP).
+7. `calc_us_tariff_landed_cost` — Compute 2027 US Base MFN + Section 301/reciprocal tariffs on factory FOB value, CBP Formal (`$32.71–$634.62` at `0.3464%`) / Informal (`$2.62`) MPF, Ocean `0.125%` HMF, brokerage, freight, and true landed unit cost.
+8. `calc_eu_uk_vat_ioss_margin` — Compute 2027 UK (`20%` VAT, `£135` threshold) & EU (`DE 19%`, `FR 20%`, `IT 22%`, `ES/NL 21%`, `PL 23%`, `€150` IOSS threshold) tax-inclusive VAT extraction, marketplace referral fee on VAT-inclusive price, import VAT reclaimability, unit net profit, and break-even ROAS/ACOS.
+9. `get_2027_platform_benchmarks` — Retrieve structured 2027 commission, FBA/WFS/Etsy/eBay, US tariff/MPF/HMF, EU/UK VAT & IOSS, SEA SST, and FX spread planning benchmarks.
 
 ### MCP Client Configuration
 
@@ -143,9 +157,9 @@ import pandas as pd
 df = pd.read_csv("data/platform_fees_2027.csv")
 print(df[["platform", "market_or_plan", "referral_or_blended_fee_pct", "fixed_fee_local"]])
 
-with open("data/fx_payout_spreads_2027.json", "r", encoding="utf-8") as f:
-    fx = json.load(f)
-print(f"Loaded {len(fx['providers'])} FX providers across {len(fx['corridors'])} corridors.")
+with open("data/western_marketplaces_2027.json", "r", encoding="utf-8") as f:
+    western = json.load(f)
+print("Loaded Western marketplaces:", list(western["calculators"].keys()))
 ```
 
 ---
@@ -154,14 +168,14 @@ print(f"Loaded {len(fx['providers'])} FX providers across {len(fx['corridors'])}
 
 If you use this dataset in research, articles, benchmarks, or AI workflows, please cite:
 
-> SellerToolAI (2027). *2027 Cross-Border E-Commerce Marketplace Fee & FX Spread Benchmarks* (v2027.1). https://sellertoolai.com/benchmarks/ (CC BY 4.0).
+> SellerToolAI (2027). *2027 Cross-Border E-Commerce Marketplace Fee & FX Spread Benchmarks* (v2027.2). https://sellertoolai.com/benchmarks/ (CC BY 4.0).
 
 ```bibtex
 @dataset{sellertoolai_2027_ecommerce_fee_benchmarks,
   author       = {SellerToolAI},
   title        = {2027 Cross-Border E-Commerce Marketplace Fee and FX Spread Benchmarks},
   year         = {2027},
-  version      = {2027.1},
+  version      = {2027.2},
   publisher    = {SellerToolAI},
   url          = {https://sellertoolai.com/benchmarks/},
   license      = {CC-BY-4.0}
@@ -170,7 +184,7 @@ If you use this dataset in research, articles, benchmarks, or AI workflows, plea
 
 ## Disclaimer
 
-All fee rates, tax formulas, and FX spreads in this repository are **2027 planning benchmarks** for unit-economics modeling. Marketplace policies, category referral tiers, FBA size bands, and regional taxes change periodically; always verify final rates against official Amazon Seller Central, TikTok Shop, Temu, Shopee, Shopify, and payment provider settlement statements.
+All fee rates, tax formulas, and FX spreads in this repository are **2027 planning benchmarks** for unit-economics modeling. Marketplace policies, category referral tiers, FBA/WFS size bands, and regional taxes change periodically; always verify final rates against official Amazon Seller Central, Walmart Seller Center, Etsy, eBay, TikTok Shop, Temu, Shopee, Shopify, and payment provider settlement statements.
 
 ---
 
@@ -192,4 +206,3 @@ Bloggers, freight forwarders / 3PLs, agencies, and Notion SOP maintainers can em
 ```
 
 Live preview & Chinese (`?lang=zh`) snippet generator: https://sellertoolai.com/embed/
-
