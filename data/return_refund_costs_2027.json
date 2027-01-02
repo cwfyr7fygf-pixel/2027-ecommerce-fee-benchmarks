@@ -1,0 +1,55 @@
+{
+  "dataset": "2027 Cross-Border Return, Refund, Chargeback & Returnless-Refund Breakeven Benchmarks",
+  "version": "2027.1",
+  "license": "CC-BY-4.0",
+  "publisher": "SellerToolAI",
+  "canonical_url": "https://sellertoolai.com/return-refund-cost-calculator/",
+  "guide_url": "https://sellertoolai.com/guides/ecommerce-return-refund-cost-margin-guide-2027/",
+  "mcp_endpoint": "https://sellertoolai.com/mcp",
+  "updated": "2027-01-02",
+  "worked_35_usd_sku_per_return_deadweight_loss": {
+    "assumptions": {
+      "selling_price_usd": 35.0,
+      "landed_cogs_usd": 7.5,
+      "parcel_weight_lb": 1.0,
+      "resellable_return_rate_pct": 50.0,
+      "return_label_and_inspection_usd": 4.8
+    },
+    "platforms": [
+      {
+        "platform": "Amazon FBA Standard",
+        "deadweight_cash_loss_usd": 9.81,
+        "revenue_equivalent_buffer_at_10pct_returns_pct": 7.8
+      },
+      {
+        "platform": "Amazon FBA Apparel (with $2.40 Return Processing Fee)",
+        "deadweight_cash_loss_usd": 12.21,
+        "revenue_equivalent_buffer_at_20pct_returns_pct": 17.0
+      },
+      {
+        "platform": "TikTok Shop US",
+        "deadweight_cash_loss_usd": 11.17,
+        "revenue_equivalent_buffer_at_10pct_returns_pct": 8.1
+      },
+      {
+        "platform": "Temu Semi-Managed",
+        "deadweight_cash_loss_usd": 12.1,
+        "revenue_equivalent_buffer_at_10pct_returns_pct": 9.3
+      },
+      {
+        "platform": "Shopify DTC (non-refundable 2.9%+$0.30 gateway fee)",
+        "deadweight_cash_loss_usd": 12.77,
+        "chargeback_loss_with_15_stripe_fee_usd": 28.32,
+        "revenue_equivalent_buffer_at_10pct_returns_pct": 10.7
+      }
+    ]
+  },
+  "returnless_refund_breakeven_rule": {
+    "formula": "landed_cogs_usd < (return_label_usd + inspection_restocking_usd) / (resellable_rate_pct / 100)",
+    "worked_example_threshold_usd": 9.6,
+    "worked_example_inputs": {
+      "return_handling_usd": 4.8,
+      "resellable_rate_pct": 50.0
+    }
+  }
+}
