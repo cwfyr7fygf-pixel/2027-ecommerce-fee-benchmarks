@@ -1,0 +1,24 @@
+{
+  "dataset": "2027 eBay US Managed Payments Final Value Fees, Store Discounts & International Benchmarks",
+  "version": "2027.1",
+  "last_verified": "2027-01-02",
+  "license": "CC-BY-4.0",
+  "source": "https://sellertoolai.com/ebay-fee-calculator/",
+  "currency": "USD",
+  "fee_basis": "Total Amount of the Sale (Item Price + Buyer Shipping + Estimated Buyer Sales Tax)",
+  "per_order_fixed_fee_usd": {
+    "orders_lte_10_usd": 0.30,
+    "orders_gt_10_usd": 0.40
+  },
+  "category_fvf_pct": {
+    "most_categories": { "no_store": 13.25, "basic_store_plus": 12.35 },
+    "computers_electronics": { "no_store": 13.25, "basic_store_plus": 9.0 },
+    "sneakers_gte_150_usd": { "no_store": 8.0, "basic_store_plus": 8.0 }
+  },
+  "discounts_and_surcharges": {
+    "top_rated_seller_plus_fvf_discount_pct": 10.0,
+    "cross_border_international_fee_pct": 1.65,
+    "managed_payments_fx_markup_up_to_pct": 3.0,
+    "wise_business_usd_conversion_est_pct": 0.45
+  }
+}
