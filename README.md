@@ -213,3 +213,7 @@ Bloggers, freight forwarders / 3PLs, agencies, and Notion SOP maintainers can em
 
 Live preview & Chinese (`?lang=zh`) snippet generator: https://sellertoolai.com/embed/
 
+## Offline 9-Sheet 2027 Excel Profit, Tariff & VAT Workbook ($9 USD)
+
+Prefer working offline in Excel or Google Sheets? Download the **SellerToolAI 2027 9-Sheet Global Cross-Border Workbook** (837 live formulas covering Amazon FBA, TikTok Shop, Temu, Shopee, Shopify DTC, 2027 US Tariff/Section 321 & EU/UK VAT/IOSS): [Get the 9-Sheet Excel Pack ($9) →](https://sellertoolai.com/go/excel?src=github-benchmarks)
+
