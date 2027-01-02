@@ -3,13 +3,13 @@
 Open-source, structured 2027 planning benchmarks for cross-border e-commerce marketplace commissions, fulfillment fees, regional VAT/SST/JCT rules, Western marketplace surcharges (Walmart WFS, Etsy, eBay), and cross-border payout FX spreads. Maintained by [SellerToolAI](https://sellertoolai.com) and released under **CC BY 4.0**.
 
 - **Web Benchmark Hub**: https://sellertoolai.com/benchmarks/
-- **Public Read-Only MCP Server (`v1.5.0`, 9 Zero-Auth Deterministic Tools)**: `https://sellertoolai.com/mcp`
+- **Public Read-Only MCP Server (`v1.6.0`, 10 Zero-Auth Deterministic Tools)**: `https://sellertoolai.com/mcp`
 - **Western Marketplace Calculators**: [Walmart WFS vs. Amazon FBA](https://sellertoolai.com/walmart-wfs-vs-amazon-fba-calculator/) · [Etsy Profit & Offsite Ads](https://sellertoolai.com/etsy-profit-calculator/) · [eBay Seller Fees](https://sellertoolai.com/ebay-fee-calculator/)
-- **2027 US Tariff & EU/UK VAT Calculators**: https://sellertoolai.com/us-tariff-landed-cost-calculator/ · https://sellertoolai.com/eu-uk-vat-ioss-calculator/
+- **2027 US Tariff, EU/UK VAT & Inventory Cashflow Calculators**: https://sellertoolai.com/us-tariff-landed-cost-calculator/ · https://sellertoolai.com/eu-uk-vat-ioss-calculator/ · https://sellertoolai.com/inventory-cashflow-reorder-calculator/
 - **MCP Server Card (SEP-2127)**: https://sellertoolai.com/.well-known/mcp/server-card.json
 - **A2A Agent Card (v0.3)**: https://sellertoolai.com/.well-known/agent-card.json
 - **AI Catalog Manifest**: https://sellertoolai.com/.well-known/ai-catalog.json
-- **Full LLM Reference (165 Canonical Pages)**: https://sellertoolai.com/llms-full.txt
+- **Full LLM Reference (171 Canonical Pages)**: https://sellertoolai.com/llms-full.txt
 - **3-in-1 Free Embeddable Calculator Widgets (Profit, DIM Weight, US Tariff)**: https://sellertoolai.com/embed/
 - **License**: [CC-BY-4.0](./LICENSE)
 
@@ -79,11 +79,11 @@ Live daily mid-market rates across **40 major corridors (19 currencies)** — co
 
 ---
 
-## Interactive Online Calculators (13 Free Tools, Browser-Local · 165 Canonical Pages)
+## Interactive Online Calculators (14 Free Tools, Browser-Local · 171 Canonical Pages)
 
-All 13 calculators run 100% locally in the browser with editable fee fields and bilingual EN/ZH support:
+All 14 calculators run 100% locally in the browser with editable fee fields and bilingual EN/ZH support:
 
-- **5-Platform Profit Comparison Hub**: https://sellertoolai.com/
+- **5-Platform Profit Comparison Hub & 8-Platform Batch CSV Screener**: https://sellertoolai.com/
 - **Amazon FBA Profit Calculator (US/UK/DE/JP)**: https://sellertoolai.com/amazon-fba-calculator/
 - **Walmart WFS vs. Amazon FBA Profit & Fee Calculator**: https://sellertoolai.com/walmart-wfs-vs-amazon-fba-calculator/
 - **Etsy Seller Profit, Regional Payments & Offsite Ads Calculator**: https://sellertoolai.com/etsy-profit-calculator/
@@ -97,6 +97,7 @@ All 13 calculators run 100% locally in the browser with editable fee fields and 
 - **Cross-Border FX & Payout Fee Calculator (19 Currencies)**: https://sellertoolai.com/fx-payout-fee-calculator/
 - **2027 US Import Tariff, Section 321, MPF/HMF & Landed Cost Calculator**: https://sellertoolai.com/us-tariff-landed-cost-calculator/
 - **2027 EU/UK VAT & £135 / €150 IOSS Margin Calculator**: https://sellertoolai.com/eu-uk-vat-ioss-calculator/
+- **2027 Inventory Cashflow, Reorder Point (ROP) & 28-Day FBA Low-Inventory Calculator**: https://sellertoolai.com/inventory-cashflow-reorder-calculator/
 - **40 Cross-Border FX Corridor Calculators**: https://sellertoolai.com/fx/
 - **54 Niche × Platform Profit Models**: https://sellertoolai.com/niches/
 - **24 Carrier Shipping & DIM Weight Calculators**: https://sellertoolai.com/shipping/
@@ -111,7 +112,7 @@ Run instant 5-platform profit & break-even ROAS, 19-currency Wise vs. SWIFT FX p
 
 ---
 
-## Public Read-Only MCP Server (`v1.5.0` — Zero-Auth, 9 Deterministic Tools)
+## Public Read-Only MCP Server (`v1.6.0` — Zero-Auth, 10 Deterministic Tools)
 
 SellerToolAI operates a free, read-only, deterministic **Model Context Protocol (MCP)** server over **Streamable HTTP** (`JSON-RPC 2.0`, no API key required, 60 req/min/IP).
 
@@ -122,7 +123,7 @@ SellerToolAI operates a free, read-only, deterministic **Model Context Protocol 
 - **A2A Agent Card (v0.3)**: https://sellertoolai.com/.well-known/agent-card.json
 - **AI Catalog Manifest (v0.9)**: https://sellertoolai.com/.well-known/ai-catalog.json
 
-### Exposed Deterministic Tools (9)
+### Exposed Deterministic Tools (10)
 
 1. `compare_5_platform_profit` — Compare 2027 unit net profit, net margin %, platform fees, break-even ROAS, and minimum price across Shopify Basic, TikTok Shop US, Temu Semi-Managed, Shopee MY/SG, and Amazon FBA US.
 2. `compare_walmart_wfs_vs_amazon_fba` — Compare 2027 Walmart WFS vs. Amazon FBA US unit net profit, margin, weight-tier fulfillment fees, and Amazon Inbound Placement (`$0.27`) & Low-Inventory (`$0.32`) surcharges vs. WFS `$0`.
@@ -132,7 +133,8 @@ SellerToolAI operates a free, read-only, deterministic **Model Context Protocol 
 6. `calc_volumetric_weight` — Compute CBM, volumetric weight, chargeable weight, and freight savings across `÷5000` (Express), `÷6000` (Air DDP/FBA/Temu), and `÷8000` (Sea DDP).
 7. `calc_us_tariff_landed_cost` — Compute 2027 US Base MFN + Section 301/reciprocal tariffs on factory FOB value, CBP Formal (`$32.71–$634.62` at `0.3464%`) / Informal (`$2.62`) MPF, Ocean `0.125%` HMF, brokerage, freight, and true landed unit cost.
 8. `calc_eu_uk_vat_ioss_margin` — Compute 2027 UK (`20%` VAT, `£135` threshold) & EU (`DE 19%`, `FR 20%`, `IT 22%`, `ES/NL 21%`, `PL 23%`, `€150` IOSS threshold) tax-inclusive VAT extraction, marketplace referral fee on VAT-inclusive price, import VAT reclaimability, unit net profit, and break-even ROAS/ACOS.
-9. `get_2027_platform_benchmarks` — Retrieve structured 2027 commission, FBA/WFS/Etsy/eBay, US tariff/MPF/HMF, EU/UK VAT & IOSS, SEA SST, and FX spread planning benchmarks.
+9. `calc_inventory_cashflow_reorder` — Compute Reorder Point (ROP), safety stock, recommended PO quantity & capital outlay, Cash Conversion Cycle (CCC), 28-day Amazon FBA Low-Inventory-Level fee risk, and peak working capital requirements.
+10. `get_2027_platform_benchmarks` — Retrieve structured 2027 commission, FBA/WFS/Etsy/eBay, US tariff/MPF/HMF, EU/UK VAT & IOSS, SEA SST, and FX spread planning benchmarks.
 
 ### MCP Client Configuration
 
