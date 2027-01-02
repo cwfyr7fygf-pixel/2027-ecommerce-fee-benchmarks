@@ -3,7 +3,7 @@
 Open-source, structured 2027 planning benchmarks for cross-border e-commerce marketplace commissions, fulfillment fees, regional VAT/SST/JCT rules, Western marketplace surcharges (Walmart WFS, Etsy, eBay), and cross-border payout FX spreads. Maintained by [SellerToolAI](https://sellertoolai.com) and released under **CC BY 4.0**.
 
 - **Web Benchmark Hub**: https://sellertoolai.com/benchmarks/
-- **Public Read-Only MCP Server (`v1.7.0`, 11 Zero-Auth Deterministic Tools)**: `https://sellertoolai.com/mcp`
+- **Public Read-Only MCP Server (`v1.8.0`, 11 Zero-Auth Deterministic Tools)**: `https://sellertoolai.com/mcp`
 - **Western Marketplace Calculators**: [Walmart WFS vs. Amazon FBA](https://sellertoolai.com/walmart-wfs-vs-amazon-fba-calculator/) · [Etsy Profit & Offsite Ads](https://sellertoolai.com/etsy-profit-calculator/) · [eBay Seller Fees](https://sellertoolai.com/ebay-fee-calculator/)
 - **2027 US Tariff, EU/UK VAT, Inventory Cashflow & Alibaba B2B Export Quote Calculators**: https://sellertoolai.com/us-tariff-landed-cost-calculator/ · https://sellertoolai.com/eu-uk-vat-ioss-calculator/ · https://sellertoolai.com/inventory-cashflow-reorder-calculator/ · https://sellertoolai.com/alibaba-export-quote-calculator/
 - **MCP Server Card (SEP-2127)**: https://sellertoolai.com/.well-known/mcp/server-card.json
@@ -83,7 +83,7 @@ Live daily mid-market rates across **40 major corridors (19 currencies)** — co
 
 ## Interactive Online Calculators (15 Free Tools, Browser-Local · 174 Canonical Pages)
 
-All 15 calculators run 100% locally in the browser with editable fee fields and bilingual EN/ZH support:
+All 16 calculators run 100% locally in the browser with editable fee fields and bilingual EN/ZH support:
 
 - **5-Platform Profit Comparison Hub & 8-Platform Batch CSV Screener**: https://sellertoolai.com/
 - **Amazon FBA Profit Calculator (US/UK/DE/JP)**: https://sellertoolai.com/amazon-fba-calculator/
@@ -115,7 +115,7 @@ Run instant 5-platform profit & break-even ROAS, 19-currency Wise vs. SWIFT FX p
 
 ---
 
-## Public Read-Only MCP Server (`v1.7.0` — Zero-Auth, 11 Deterministic Tools)
+## Public Read-Only MCP Server (`v1.8.0` — Zero-Auth, 11 Deterministic Tools)
 
 SellerToolAI operates a free, read-only, deterministic **Model Context Protocol (MCP)** server over **Streamable HTTP** (`JSON-RPC 2.0`, no API key required, 60 req/min/IP).
 
